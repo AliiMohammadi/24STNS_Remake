@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using EZCameraShake;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -16,6 +17,8 @@ public class GameController : MonoBehaviour
 
 	public GUIpanelController PanelController;
 
+	public ShakeByEvent CameraChaker;
+
 	public List<Cockroach> cockroaches = new List<Cockroach>();
 	public List<Bandit> Bandits = new List<Bandit>();
 
@@ -31,6 +34,7 @@ public class GameController : MonoBehaviour
         PanelController = FindObjectOfType<GUIpanelController>();
         PlayerWeapon = FindObjectOfType<WeaopnController>();
         PlayerHealth = FindObjectOfType<PlayerHealth>();
+        CameraChaker = FindObjectOfType<ShakeByEvent>();
         cockroaches = FindObjectsOfType<Cockroach>().ToList();
     }
 	void Start () 

@@ -56,6 +56,17 @@
      <Compile Include="Assets\Scripts\CustomClass\SaveAndLoad.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Bullet.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Camera\CameraSideSmoth.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\ItemEffct.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\RippleEffect.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeByDistance.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeByEvent.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeOnKeyPress.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeOnTrigger.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\ShakeDemo.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\CameraShakeInstance.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\CameraShakePresets.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\CameraShaker.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\Utilities\CameraUtilities.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Characters\Enemies\Bandit.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Characters\Enemies\Cockroach.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Characters\NPC.cs" />
