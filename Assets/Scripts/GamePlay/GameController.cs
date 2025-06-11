@@ -12,6 +12,7 @@ public class GameController : MonoBehaviour
 
 	public Transform PlayerPosition;
 	public WeaopnController PlayerWeapon;
+	public PlayerHealth PlayerHealth;
 
 	public GUIpanelController PanelController;
 
@@ -29,6 +30,7 @@ public class GameController : MonoBehaviour
 
         PanelController = FindObjectOfType<GUIpanelController>();
         PlayerWeapon = FindObjectOfType<WeaopnController>();
+        PlayerHealth = FindObjectOfType<PlayerHealth>();
         cockroaches = FindObjectsOfType<Cockroach>().ToList();
     }
 	void Start () 

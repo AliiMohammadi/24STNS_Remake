@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
@@ -81,9 +82,9 @@ public class ClassicMode : MonoBehaviour
         DarknessMaterial.color = new Color(1,1,1);
         //clock.SetTime(new System.TimeSpan(7,30,0));
 
-        RandomRainstart = (int)Random.Range(StartRainAt, StartRainAt * 1.33f);
+        RandomRainstart = (int)UnityEngine.Random.Range(StartRainAt, StartRainAt * 1.33f);
 
-        NextLighning = (int)Random.Range(RandomRainstart, RandomRainstart * 2.5f);
+        NextLighning = (int)UnityEngine.Random.Range(RandomRainstart, RandomRainstart * 2.5f);
 
         DefualtMagAmount = GameController.instance.PlayerWeapon.Mags;
         GameController.instance.PlayerWeapon.Mags = uint.MaxValue;
@@ -120,32 +121,16 @@ public class ClassicMode : MonoBehaviour
         SetRain();
         SparkLightning();
 
-        if (750 < Score)
-            ReleasTeenCokcroaches();
-        if (150 < Score)
-            RelaseBandits();
+        TriggerAfter(150, RelaseBandits);
+        TriggerAfter(200, ReleaseArmmorItem);
+        TriggerAfter(750, ReleasTeenCokcroaches);
 
-        //if (150 < Score)
-        //{
-        //    if (!SpawnedBandit)
-        //    {
-        //        spawner.SpawnItem(spawner.Objects[13]);
-        //        SpawnedBandit = true;
-        //    }
+    }
 
-        //    RelaseBandits();
-        //}
-
-        //if(150 < Score && !ShowedBandit)
-        //{
-        //    if (afterbanditsteps < afterbanditstepcounter)
-        //    {
-        //        EnableCockroaches(true);
-        //        ShowedBandit = true;
-        //    }
-        //    else
-        //        afterbanditstepcounter++;
-        //}
+    void TriggerAfter(ulong score,Action act)
+    {
+        if (Score > score)
+            act();
     }
 
     void RewardWeaponsCheck()
@@ -238,8 +223,9 @@ public class ClassicMode : MonoBehaviour
         Lightning.SetActive(false);
         Lightning.SetActive(true);
 
-        NextLighning = (int)Random.Range(Score, Score + 100);
+        NextLighning = (int)UnityEngine.Random.Range(Score, Score + 100);
     }
+
     void ReleasTeenCokcroaches()
     {
         spawner.Objects[12].SpawnProbeblity = 1.5f;
@@ -247,6 +233,10 @@ public class ClassicMode : MonoBehaviour
     void RelaseBandits()
     {
         spawner.Objects[13].SpawnProbeblity = 0.4f;
+    }
+    void ReleaseArmmorItem()
+    {
+        spawner.Objects[14].SpawnProbeblity = 0.2f;
     }
     void EnableCockroaches(bool enable)
     {

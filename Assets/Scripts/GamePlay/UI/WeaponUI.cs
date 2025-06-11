@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class WeaponUI : MonoBehaviour 
 {
     public Text WeaponText;
+    public GameObject ArmmorImage;
 
     void Update()
     {
@@ -16,7 +17,10 @@ public class WeaponUI : MonoBehaviour
     {
         uint ammo = GameController.instance.PlayerWeapon.Ammo;
         uint mag = GameController.instance.PlayerWeapon.Mags;
+        uint arm = GameController.instance.PlayerHealth.Armmor;
 
         WeaponText.text = ammo + "\\" + mag;
+
+        ArmmorImage.SetActive(arm > 0);
     }
 }

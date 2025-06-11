@@ -55,18 +55,21 @@
   <ItemGroup>
      <Compile Include="Assets\Scripts\CustomClass\SaveAndLoad.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Bullet.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Camera\CameraSideSmoth.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Characters\Enemies\Bandit.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Characters\Enemies\Cockroach.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Characters\NPC.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Explosive.cs" />
      <Compile Include="Assets\Scripts\GamePlay\GameController.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Items\Ammo.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Items\Vest.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Items\WeaponItem.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Objects\BreakableObject.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Objects\ExplosiveObject.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Objects\TemproryObject.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Physics\Drop.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Player\animatorFunctionsetter.cs" />
+     <Compile Include="Assets\Scripts\GamePlay\Player\PlayerHealth.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Player\PlayerMovement.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Player\WeaopnController.cs" />
      <Compile Include="Assets\Scripts\GamePlay\Player\WeaponInfo.cs" />

@@ -45,6 +45,9 @@ public class WeaopnController : MonoBehaviour
     float MinPitchSound;
     float MaxPitchSound;
 
+    float XdomainMin = -5.7f;
+    float XdomainMax = 6.7f;
+
     void Start()
     {
         MinPitchSound = 1;
@@ -66,6 +69,9 @@ public class WeaopnController : MonoBehaviour
     {
         if (!IsAiming)
         {
+            if (!IsInDomain())
+                return;
+
             WeaponObject.transform.up = Vector2.zero;
 
             WeaponObject.transform.position = new Vector2(Camera.main.ScreenToWorldPoint(Input.mousePosition).x, WeaponObject.transform.position.y);
@@ -150,6 +156,11 @@ public class WeaopnController : MonoBehaviour
         SoundPlayer.PlayAudio(ReloadSound);
         Animator.SetTrigger("Reload");
         OnReload.Invoke();
+    }
+
+    bool IsInDomain()
+    {
+        return (transform.position.x >= XdomainMin && transform.position.x <= XdomainMax);
     }
 
     public void Fier()

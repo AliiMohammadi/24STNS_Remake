@@ -51,7 +51,7 @@ public class Bullet : MonoBehaviour
 	{
         if (FriendlyFier)
             if (collision.gameObject.tag == "Player")
-                GameController.instance.GameOver();
+                GameController.instance.PlayerHealth.TakeDamage(1);
 
         if (type != BulletType.Brutal)
             return;
@@ -61,9 +61,7 @@ public class Bullet : MonoBehaviour
         if (IsEnemy(collision.gameObject))
             GameController.instance.KillCockRoach(collision.gameObject);
 
-        if (FriendlyFier)
-            if (collision.gameObject.tag == "Player")
-                GameController.instance.GameOver();
+
     }
 
     protected bool IsEnemy(GameObject gameObject)
