@@ -30,6 +30,7 @@ public class ClassicMode : MonoBehaviour
     public GameObject Glock45Reward;
     public GameObject Colt1911Reward;
     public GameObject UZIReward;
+    public GameObject FriendlyBanditReward;
 
     public GameObject GamePlayUI;
     public GameObject MenuUI;
@@ -121,9 +122,12 @@ public class ClassicMode : MonoBehaviour
         SetRain();
         SparkLightning();
 
-        TriggerAfter(150, RelaseBandits);
-        TriggerAfter(200, ReleaseArmmorItem);
-        TriggerAfter(750, ReleasTeenCokcroaches);
+        TriggerAfter(150, RelaseBandit2s);
+        TriggerAfter(150, ReleaseArmmorItem);
+        TriggerAfter(200, ReleaseRinoCockroach);
+        TriggerAfter(350, ReleaseWoodCockroach);
+        TriggerAfter(400, RelaseBandits);
+        TriggerAfter(400, ReleasTeenCokcroaches);
 
     }
 
@@ -137,12 +141,24 @@ public class ClassicMode : MonoBehaviour
     {
         int record = SaveAndLoad.TopRecord;
 
-        if(record >= 1000)
+        if(record >= 700)
             Glock45Reward.SetActive(true);
-        if (record >= 1700)
+        else 
+            Destroy(Glock45Reward);
+
+        if (record >= 1000)
             Colt1911Reward.SetActive(true);
-        if (record >= 2500)
+        else
+            Destroy(Colt1911Reward);
+        if (record >= 2000)
             UZIReward.SetActive(true);
+        else
+            Destroy(UZIReward);
+
+        if (record >= 1500)
+            FriendlyBanditReward.SetActive(true);
+        else
+            Destroy(FriendlyBanditReward);
     }
     void HideMenu()
     {
@@ -228,15 +244,27 @@ public class ClassicMode : MonoBehaviour
 
     void ReleasTeenCokcroaches()
     {
-        spawner.Objects[12].SpawnProbeblity = 1.5f;
+        spawner.Objects[12].SpawnProbeblity = 1.2f;
     }
     void RelaseBandits()
     {
-        spawner.Objects[13].SpawnProbeblity = 0.4f;
+        spawner.Objects[13].SpawnProbeblity = 10;
+    }
+    void RelaseBandit2s()
+    {
+        spawner.Objects[15].SpawnProbeblity = 10;
     }
     void ReleaseArmmorItem()
     {
         spawner.Objects[14].SpawnProbeblity = 0.2f;
+    }
+    void ReleaseWoodCockroach()
+    {
+        spawner.Objects[17].SpawnProbeblity = 35;
+    }
+    void ReleaseRinoCockroach()
+    {
+        spawner.Objects[18].SpawnProbeblity = 25f;
     }
     void EnableCockroaches(bool enable)
     {
@@ -262,6 +290,9 @@ public class ClassicMode : MonoBehaviour
     }
     public void Restart()
     {
+        if (!Gamestarted)
+            return;
+
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

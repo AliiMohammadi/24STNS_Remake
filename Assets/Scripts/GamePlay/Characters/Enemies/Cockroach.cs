@@ -17,6 +17,7 @@ public class Cockroach : NPC
 	public ChaseType MoveType;
 
 	public Transform Target;
+	public GameObject ExplotionBody;
 
 	public float MinSize;
 	public float MaxSize;
@@ -25,7 +26,13 @@ public class Cockroach : NPC
 
 	protected Animator animator;
 
-	int Zigzagdomain = 4;
+	protected int ExploitWithBulletprobbility = 2;
+
+	protected int Zigzagdomain = 4;
+
+	const float ATTACK_EFFICENCY_DISTANCE = 0.3000f;
+
+	bool Diewithexplotionanimation;
 
     uint x;
 	sbyte i;
@@ -46,7 +53,11 @@ public class Cockroach : NPC
 		animator = GetComponent<Animator>();
 
 		GameController.instance.cockroaches.Add(this);
-    }
+
+		if(ExplotionBody != null)
+			Diewithexplotionanimation = (UnityEngine.Random.Range(0, 100) <= ExploitWithBulletprobbility);
+
+	}
 	protected override void Update () 
     {
         base.Update();
@@ -59,7 +70,7 @@ public class Cockroach : NPC
 	{
 		float Distance = Vector2.Distance(transform.position, target.position);
 
-		if (Distance <= 0.1f)
+		if (Distance <= ATTACK_EFFICENCY_DISTANCE)
 		{
 			GameController.instance.GameOver();
 			OnCatchTarget.Invoke();
@@ -89,17 +100,40 @@ public class Cockroach : NPC
 		Move(TargetLocation);
     }
 
-	public override void Die()
-	{
-        animator.SetBool("Dead",true);
+    public override void Die()
+    {
+		if(Diewithexplotionanimation)
+        {
+			DieWithExplotion();
+			return;
+        }
+
+        animator.SetBool("Dead", true);
 
         GameController.instance.cockroaches.Remove(this);
-		GameController.instance.OnEnemyDie.Invoke();
+        GameController.instance.OnEnemyDie.Invoke();
 
-		GetComponent<CircleCollider2D>().enabled = false;
+        GetComponent<CircleCollider2D>().enabled = false;
 
         GetComponent<SpriteRenderer>().sortingOrder = 0;
 
         base.Die();
     }
+	public virtual void DieWithExplotion()
+    {
+		if(ExplotionBody == null)
+        {
+			Die();
+			return;
+        }
+
+		GameController.instance.cockroaches.Remove(this);
+		GameController.instance.OnEnemyDie.Invoke();
+
+		Instantiate(ExplotionBody,null).transform.position = transform.position;
+
+		base.Die();
+
+		Destroy(gameObject);
+	}
 }

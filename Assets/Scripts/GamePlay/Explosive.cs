@@ -11,6 +11,6 @@ public class Explosive : MonoBehaviour
     {
 
         if (collision.gameObject.tag == "Enemy")
-            GameController.instance.cockroaches.Where(x => x.gameObject.Equals(collision.gameObject)).First().Die();
+            GameController.instance.cockroaches.Where(x => x.gameObject.Equals(collision.gameObject)).First().DieWithExplotion();
     }
 }

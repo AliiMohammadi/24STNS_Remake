@@ -43,9 +43,13 @@ public class GameController : MonoBehaviour
 
     }
 
-	public void KillCockRoach(GameObject enemy)
+	public void KillCockRoach(GameObject enemy , int dieType)
 	{
-        cockroaches.Where(x => x.gameObject.Equals(enemy)).First().Die();
+        if(dieType == 0)
+            cockroaches.Where(x => x.gameObject.Equals(enemy)).First().Die();
+        else if (dieType == 1)
+            cockroaches.Where(x => x.gameObject.Equals(enemy)).First().DieWithExplotion();
+
     }
     public void KillBandit(GameObject enemy)
     {
@@ -58,6 +62,11 @@ public class GameController : MonoBehaviour
 
         PlayerWeapon.enabled = false;
         OnGameOver.Invoke();
+    }
+
+    public void Exit()
+    {
+        Application.Quit();
     }
 
 	public bool IsLeftBehinded(Vector2 ObjectPosition)

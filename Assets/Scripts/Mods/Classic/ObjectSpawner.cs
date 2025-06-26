@@ -17,8 +17,8 @@ public class ObjectSpawner : MonoBehaviour
 
     void Start()
     {
-        Camwidth = Camera.main.pixelWidth / 200;
-        Camheight = Camera.main.pixelHeight / 200;
+        Camwidth = Camera.main.pixelWidth / 282;
+        Camheight = Camera.main.pixelHeight / 120;
     }
 
     public void SpawnRandom()

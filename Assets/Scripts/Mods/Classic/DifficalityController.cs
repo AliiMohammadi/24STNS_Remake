@@ -29,7 +29,7 @@ public class DifficalityController : MonoBehaviour
 
     public void AddOneLevelHigher()
     {
-        Add(0, 1);
+        Add(0, 0.7f);
         Add(1, 0.025f);
         Add(5, 0.004f);
 

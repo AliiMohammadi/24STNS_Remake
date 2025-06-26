@@ -78,6 +78,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f6c1632c58810d4ead2cda598afcc59, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  BreakParticles: {fileID: 1687564966198968, guid: 095136ed0e1c7a64da771d414daaadf5,
+    type: 2}
   BreackSound: {fileID: 8300000, guid: 2a2561cd11f7cdb478652d153bbde08b, type: 3}
 --- !u!212 &212531686731462332
 SpriteRenderer:

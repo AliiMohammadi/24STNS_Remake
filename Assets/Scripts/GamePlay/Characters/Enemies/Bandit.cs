@@ -9,8 +9,10 @@ using UnityEngine.UI;
 
 public class Bandit : NPC
 {
-    [HideInInspector]
     public int AimDelay = 140;
+    [Range(0,15)]
+    public int AimRecoil = 10;
+
     [HideInInspector]
     public float AimLeastDistance;
 
@@ -22,6 +24,7 @@ public class Bandit : NPC
     public GameObject FlashLight;
     public GameObject BulletPrifab;
     public GameObject ShellObject;
+    public GameObject BloodEffect;
     public Transform FierPosition;
     public Transform ShellDropPosition;
     public AudioClip ShotSound;
@@ -30,7 +33,6 @@ public class Bandit : NPC
 
     protected AudioSource FootStep;
 
-    protected int AimRecoil = 10;
     protected float MaximumDistanceToShot = 2;
     protected float MinimumDistanceToShot = 10;
 
@@ -63,12 +65,14 @@ public class Bandit : NPC
         foreach (Cockroach t in GameController.instance.cockroaches)
             Targets.Add(new TargetInfo(t.transform, 1, TargetInfo.AimTypes.Unaccurate));
 
+    }
 
+    protected virtual void FixedUpdate()
+    {
         if (IsUndecided())
             IdleMode();
         else
             AttackTarget(GetNearstTarget());
-
     }
 
     public override void Die()
@@ -89,6 +93,11 @@ public class Bandit : NPC
     }
 
     void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == "Bullet")
+            TakeDamage(50);
+    }
+    void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.tag == "Bullet")
             TakeDamage(50);
@@ -187,6 +196,13 @@ public class Bandit : NPC
         shotallow = false;
         x = 0;
         delayValue = AimDelay;
+    }
+
+    public override void TakeDamage(int DamageMount)
+    {
+        base.TakeDamage(DamageMount);
+		Instantiate(BloodEffect, null).transform.position = transform.position;
+        
     }
 
     protected bool AimAt(Transform location)

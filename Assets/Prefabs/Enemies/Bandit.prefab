@@ -345,7 +345,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 423e06af34d9fca4abb2cddebc8df21e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Health: 150
+  Health: 170
   Speed: 2
   RotationSpeed: 2
   OnDeath:
@@ -353,7 +353,8 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine.CoreModule, Version=0.0.0.0,
       Culture=neutral, PublicKeyToken=null
-  AimDelay: 140
+  AimDelay: 250
+  AimRecoil: 10
   AimLeastDistance: 6.5
   Targets:
   - Object: {fileID: 0}
@@ -364,6 +365,8 @@ MonoBehaviour:
   BulletPrifab: {fileID: 1496808972701414, guid: 57c2f4fbc7fc05941819161aadf8683a,
     type: 2}
   ShellObject: {fileID: 1025330160661022, guid: 2c682bebf14af084ca245c8b5c024c86,
+    type: 2}
+  BloodEffect: {fileID: 1228341142106250, guid: 5e9aeafe1a93f7347a09588624d9fe81,
     type: 2}
   FierPosition: {fileID: 4878700447953806}
   ShellDropPosition: {fileID: 4030630888368322}

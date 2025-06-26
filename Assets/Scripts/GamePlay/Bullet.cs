@@ -38,7 +38,7 @@ public class Bullet : MonoBehaviour
         SoundPlayer.PlayAudio(ReflectSounds[Random.Range(0, ReflectSounds.Length-1)]);
 
 		if (IsEnemy(collision.gameObject))
-            GameController.instance.KillCockRoach(collision.gameObject);
+            GameController.instance.KillCockRoach(collision.gameObject , 0);
 
         if (FriendlyFier)
             if (collision.gameObject.tag == "Player")
@@ -59,7 +59,7 @@ public class Bullet : MonoBehaviour
         SoundPlayer.PlayAudio(ReflectSounds[Random.Range(0, ReflectSounds.Length - 1)]);
 
         if (IsEnemy(collision.gameObject))
-            GameController.instance.KillCockRoach(collision.gameObject);
+            GameController.instance.KillCockRoach(collision.gameObject , 1);
 
 
     }

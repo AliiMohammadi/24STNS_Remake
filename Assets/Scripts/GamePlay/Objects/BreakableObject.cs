@@ -6,6 +6,7 @@ using UnityEngine.UI;
 
 public class BreakableObject : TemproryObject 
 {
+    public GameObject BreakParticles;
     public AudioClip BreackSound;
 
     void OnCollisionEnter2D(Collision2D collision)
@@ -27,6 +28,9 @@ public class BreakableObject : TemproryObject
 
     void Break()
     {
+        if(BreakParticles != null)
+            Instantiate(BreakParticles, null).transform.position = transform.position;
+
         SoundPlayer.PlayAudio(BreackSound, 0.5f);
         Destroy(gameObject);
     }

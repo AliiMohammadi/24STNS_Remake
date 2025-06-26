@@ -221,9 +221,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   type: 0
-  Speed: 5000
+  Speed: 3500
   LifeTime: 1
   MaxDeflect: 1
+  FriendlyFier: 0
   ReflectSounds:
   - {fileID: 8300000, guid: a2668fc2fe12628489695c36579dd78f, type: 3}
   - {fileID: 8300000, guid: efc825a87229dd9499c5c28916ca2874, type: 3}
