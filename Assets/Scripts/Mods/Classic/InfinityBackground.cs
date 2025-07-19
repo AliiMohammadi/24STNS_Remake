@@ -28,6 +28,11 @@ public class InfinityBackground : MonoBehaviour
 
         ulong n = (ulong)Mathf.Ceil(CameraPosition.y / Ydistance);
 
+        if (n == 0)
+            return;
+
+        nextSteploc = n*Ydistance;
+
         backgroundindex++;
 
         if (backgroundindex >= Backgrounds.Count)
@@ -37,7 +42,6 @@ public class InfinityBackground : MonoBehaviour
 
         Backgrounds[backgroundindex].position = new Vector2(cur.x, (n * Ydistance));
 
-        nextSteploc = n*Ydistance;
 
         OnNextStep.Invoke();
     }

@@ -28,7 +28,9 @@ public class ExplosiveObject : TemproryObject
     void Explode()
     {
         GameController.instance.CameraChaker.Shake(2,20,1.2f);
-        Instantiate(Explosive, transform).transform.SetParent(null);
+        GameObject ex = Instantiate(Explosive, transform);
+        ex.transform.SetParent(null);
+        ex.transform.position = transform.position;
         Destroy(gameObject);
     }
 }

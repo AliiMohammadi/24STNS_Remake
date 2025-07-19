@@ -74,7 +74,6 @@ public class ClassicMode : MonoBehaviour
     {
 
         Screen.SetResolution(1439,1080,true);
-        Application.targetFrameRate = 20;
 
         spawner = FindObjectOfType<ObjectSpawner>();
         StartYstep = GameController.instance.PlayerPosition.position.y;
@@ -96,7 +95,6 @@ public class ClassicMode : MonoBehaviour
 
     void Update()
     {
-        Application.targetFrameRate = 20;
 
         if (!Input.GetKeyDown(KeyCode.W))
             return;
@@ -248,11 +246,11 @@ public class ClassicMode : MonoBehaviour
     }
     void RelaseBandits()
     {
-        spawner.Objects[13].SpawnProbeblity = 10;
+        spawner.Objects[13].SpawnProbeblity = 2;
     }
     void RelaseBandit2s()
     {
-        spawner.Objects[15].SpawnProbeblity = 10;
+        spawner.Objects[15].SpawnProbeblity = 2;
     }
     void ReleaseArmmorItem()
     {
@@ -260,11 +258,11 @@ public class ClassicMode : MonoBehaviour
     }
     void ReleaseWoodCockroach()
     {
-        spawner.Objects[17].SpawnProbeblity = 35;
+        spawner.Objects[17].SpawnProbeblity = 2;
     }
     void ReleaseRinoCockroach()
     {
-        spawner.Objects[18].SpawnProbeblity = 25f;
+        spawner.Objects[18].SpawnProbeblity = 2;
     }
     void EnableCockroaches(bool enable)
     {
