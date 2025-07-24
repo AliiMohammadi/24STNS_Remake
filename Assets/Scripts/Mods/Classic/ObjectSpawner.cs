@@ -53,6 +53,8 @@ public class ObjectSpawner : MonoBehaviour
     public class ObjectInfo
     {
         [SerializeField]
+        public string Name;
+        [SerializeField]
         public GameObject gameObject;
         [Range(0, 100)]
         public float SpawnProbeblity;

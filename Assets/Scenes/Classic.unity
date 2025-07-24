@@ -423,6 +423,7 @@ Transform:
   m_Children:
   - {fileID: 519420032}
   - {fileID: 1253606444}
+  - {fileID: 1232554111}
   m_Father: {fileID: 0}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -13821,7 +13822,7 @@ GameObject:
   - component: {fileID: 1232554112}
   - component: {fileID: 1232554114}
   m_Layer: 0
-  m_Name: Directional Light
+  m_Name: Lightning
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13834,13 +13835,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1232554110}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1700684015}
-  m_RootOrder: 1
+  m_Father: {fileID: 126636835}
+  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
 --- !u!95 &1232554112
 Animator:
@@ -14271,134 +14272,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!1 &1280456507
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1280456508}
-  - component: {fileID: 1280456509}
-  m_Layer: 0
-  m_Name: Gunshotsound
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1280456508
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1280456507}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1689524693}
-  m_RootOrder: 1
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!82 &1280456509
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1280456507}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 9f15c945125b17d49afff0cbb5ecf489, type: 3}
-  m_PlayOnAwake: 0
-  m_Volume: 0.5
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1 &1281874868
 GameObject:
   m_ObjectHideFlags: 0
@@ -14652,58 +14525,76 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Objects:
-  - gameObject: {fileID: 1133750458326530, guid: da9eabf9c75306e4bb0827be6a7e8797,
+  - Name: Cockroach
+    gameObject: {fileID: 1133750458326530, guid: da9eabf9c75306e4bb0827be6a7e8797,
       type: 3}
     SpawnProbeblity: 1.2
-  - gameObject: {fileID: 1047347966977770, guid: 8f4ed3412facc244d85979fa55892f44,
+  - Name: Ammo
+    gameObject: {fileID: 1047347966977770, guid: 8f4ed3412facc244d85979fa55892f44,
       type: 3}
     SpawnProbeblity: 0.8
-  - gameObject: {fileID: 1003576842908142, guid: abbbe0641d2651246be03df982576505,
+  - Name: UZ
+    gameObject: {fileID: 1003576842908142, guid: abbbe0641d2651246be03df982576505,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1738254361138684, guid: c9801871b378f1840bb609a5dcb19fbe,
+  - Name: HandGun
+    gameObject: {fileID: 1738254361138684, guid: c9801871b378f1840bb609a5dcb19fbe,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1084782697762578, guid: 88cea2768db70d543ab9d8fe42006a6c,
+  - Name: GlassBottle
+    gameObject: {fileID: 1084782697762578, guid: 88cea2768db70d543ab9d8fe42006a6c,
       type: 3}
     SpawnProbeblity: 0.06
-  - gameObject: {fileID: 1491336770808794, guid: 0251d10525b26b041a295008d663acd0,
+  - Name: ExplosiveBottle
+    gameObject: {fileID: 1491336770808794, guid: 0251d10525b26b041a295008d663acd0,
       type: 3}
     SpawnProbeblity: 0.06
-  - gameObject: {fileID: 1989016883397896, guid: 9f44a6cac40f28943a98662e4dd2ab9f,
+  - Name: Box
+    gameObject: {fileID: 1989016883397896, guid: 9f44a6cac40f28943a98662e4dd2ab9f,
       type: 3}
     SpawnProbeblity: 0.085
-  - gameObject: {fileID: 1998038381426702, guid: 432b0c6a6edad6241a1e5f28364541fd,
+  - Name: Ball
+    gameObject: {fileID: 1998038381426702, guid: 432b0c6a6edad6241a1e5f28364541fd,
       type: 3}
     SpawnProbeblity: 0.06
-  - gameObject: {fileID: 1114700035542122, guid: 0d1b659e0c8facc43ac538c8437bdec2,
+  - Name: Colacan
+    gameObject: {fileID: 1114700035542122, guid: 0d1b659e0c8facc43ac538c8437bdec2,
       type: 3}
     SpawnProbeblity: 0.06
-  - gameObject: {fileID: 1913818497901804, guid: b3c9ab995a8f0f44587202ae3b1149ff,
+  - Name: Whell
+    gameObject: {fileID: 1913818497901804, guid: b3c9ab995a8f0f44587202ae3b1149ff,
       type: 3}
     SpawnProbeblity: 0.06
-  - gameObject: {fileID: 1567603879514722, guid: 6bdc8cad15b14b1438a4d2ef8e477671,
+  - Name: Glock45
+    gameObject: {fileID: 1567603879514722, guid: 6bdc8cad15b14b1438a4d2ef8e477671,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1964705849929516, guid: 6ff8acc441ba4ee43853855b730014cf,
+  - Name: Colt1911
+    gameObject: {fileID: 1964705849929516, guid: 6ff8acc441ba4ee43853855b730014cf,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1700165120981706, guid: fcbe5e6252c268a4cabb416bc07a03f6,
+  - Name: TeenCockroach
+    gameObject: {fileID: 1700165120981706, guid: fcbe5e6252c268a4cabb416bc07a03f6,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1450495983874598, guid: 9f5d865535810984295715e0a6ebbf37,
+  - Name: Bandit
+    gameObject: {fileID: 1450495983874598, guid: 9f5d865535810984295715e0a6ebbf37,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1799948432816876, guid: 600bd6720f5ae2145a48796ef3acfd3d,
+  - Name: Vest
+    gameObject: {fileID: 1799948432816876, guid: 600bd6720f5ae2145a48796ef3acfd3d,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1904933902421986, guid: b9bc6cbbfe7692c498bea149b5c659c7,
+  - Name: Bandit2
+    gameObject: {fileID: 1904933902421986, guid: b9bc6cbbfe7692c498bea149b5c659c7,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1110422342985480, guid: 4391f5803098eac4b884a5b05d0df4ca,
+  - Name: WoodCockraoch
+    gameObject: {fileID: 1110422342985480, guid: 4391f5803098eac4b884a5b05d0df4ca,
       type: 3}
     SpawnProbeblity: 0
-  - gameObject: {fileID: 1751463403819180, guid: dedf6515ace20df45a7e1eec112d5c5c,
+  - Name: RinoCockroach
+    gameObject: {fileID: 1751463403819180, guid: dedf6515ace20df45a7e1eec112d5c5c,
       type: 3}
     SpawnProbeblity: 0
   Spawnmode: 1
@@ -15932,134 +15823,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!1 &1468141601
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1468141602}
-  - component: {fileID: 1468141603}
-  m_Layer: 0
-  m_Name: Gunshotsound (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1468141602
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1468141601}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1689524693}
-  m_RootOrder: 2
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!82 &1468141603
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1468141601}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 9f15c945125b17d49afff0cbb5ecf489, type: 3}
-  m_PlayOnAwake: 0
-  m_Volume: 0.5
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1001 &1502272300
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16766,8 +16529,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1157120468}
-  - {fileID: 1280456508}
-  - {fileID: 1468141602}
   m_Father: {fileID: 1292892204}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -16879,7 +16640,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1582049230}
-  - {fileID: 1232554111}
   m_Father: {fileID: 0}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

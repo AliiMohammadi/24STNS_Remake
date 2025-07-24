@@ -120,12 +120,12 @@ public class ClassicMode : MonoBehaviour
         SetRain();
         SparkLightning();
 
-        TriggerAfter(150, RelaseBandit2s);
+        TriggerAfter(150, RelaseBandit2);
         TriggerAfter(150, ReleaseArmmorItem);
         TriggerAfter(200, ReleaseRinoCockroach);
         TriggerAfter(350, ReleaseWoodCockroach);
         TriggerAfter(400, RelaseBandits);
-        TriggerAfter(400, ReleasTeenCokcroaches);
+        TriggerAfter(450, ReleasTeenCokcroaches);
 
     }
 
@@ -242,15 +242,15 @@ public class ClassicMode : MonoBehaviour
 
     void ReleasTeenCokcroaches()
     {
-        spawner.Objects[12].SpawnProbeblity = 1.2f;
+        spawner.Objects[12].SpawnProbeblity = spawner.Objects[0].SpawnProbeblity / 3;
     }
     void RelaseBandits()
     {
-        spawner.Objects[13].SpawnProbeblity = 2;
+        spawner.Objects[13].SpawnProbeblity = 0.2f;
     }
-    void RelaseBandit2s()
+    void RelaseBandit2()
     {
-        spawner.Objects[15].SpawnProbeblity = 2;
+        spawner.Objects[15].SpawnProbeblity = 0.2f;
     }
     void ReleaseArmmorItem()
     {
@@ -258,11 +258,11 @@ public class ClassicMode : MonoBehaviour
     }
     void ReleaseWoodCockroach()
     {
-        spawner.Objects[17].SpawnProbeblity = 2;
+        spawner.Objects[16].SpawnProbeblity = spawner.Objects[0].SpawnProbeblity / 6;
     }
     void ReleaseRinoCockroach()
     {
-        spawner.Objects[18].SpawnProbeblity = 2;
+        spawner.Objects[17].SpawnProbeblity = spawner.Objects[0].SpawnProbeblity / 6;
     }
     void EnableCockroaches(bool enable)
     {
