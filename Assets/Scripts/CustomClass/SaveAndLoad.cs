@@ -16,4 +16,15 @@ public static class SaveAndLoad
             PlayerPrefs.SetInt("TopRecord",value);
         }
     }
+    public static int LastRecord
+    {
+        get
+        {
+            return PlayerPrefs.GetInt("LastRecord", 0);
+        }
+        set
+        {
+            PlayerPrefs.SetInt("LastRecord", value);
+        }
+    }
 }

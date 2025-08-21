@@ -41,12 +41,15 @@ public class ObjectSpawner : MonoBehaviour
         for (int i = 0; i < n; i++)
             SpawnRandom();
     }
-    public void SpawnItem(ObjectInfo item)
+    public GameObject SpawnItem(ObjectInfo item)
     {
+        GameObject newg;
         Vector2 CameraPos = Camera.main.transform.position;
 
         Vector2 Position = new Vector2(CameraPos.x + UnityEngine.Random.Range(-Camwidth, Camwidth), CameraPos.y + UnityEngine.Random.Range(Camheight, Camheight * 4));
-        Instantiate(item.gameObject, null).transform.position = Position;
+        newg = Instantiate(item.gameObject, null);
+        newg.transform.position = Position;
+        return newg;
     }
 
     [Serializable]

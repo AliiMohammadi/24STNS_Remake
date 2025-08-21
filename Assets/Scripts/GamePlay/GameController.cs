@@ -5,6 +5,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using STNS.Networking;
 
 public class GameController : MonoBehaviour 
 {
@@ -14,6 +15,7 @@ public class GameController : MonoBehaviour
 	public Transform PlayerPosition;
 	public WeaopnController PlayerWeapon;
 	public PlayerHealth PlayerHealth;
+    public NetworkManager Networkmanager;
 
 	public GUIpanelController PanelController;
 
@@ -24,6 +26,7 @@ public class GameController : MonoBehaviour
 
 	public float EnemiesSpeed;
 
+	public UnityEvent OnStartGame;
 	public UnityEvent OnEnemyDie;
 	public UnityEvent OnGameOver;
 
@@ -35,12 +38,12 @@ public class GameController : MonoBehaviour
         PlayerWeapon = FindObjectOfType<WeaopnController>();
         PlayerHealth = FindObjectOfType<PlayerHealth>();
         CameraChaker = FindObjectOfType<ShakeByEvent>();
+        Networkmanager = FindObjectOfType<NetworkManager>();
         cockroaches = FindObjectsOfType<Cockroach>().ToList();
     }
 	void Start () 
     {
         Time.timeScale = 1;
-
     }
 
 	public void KillCockRoach(GameObject enemy , int dieType)

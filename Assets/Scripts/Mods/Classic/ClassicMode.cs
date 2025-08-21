@@ -4,18 +4,36 @@ using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 using UnityEngine.Analytics;
+using UnityEngine.Events;
 using UnityEngine.Experimental.GlobalIllumination;
+using UnityEngine.Purchasing.MiniJSON;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class ClassicMode : MonoBehaviour 
+public partial class ClassicMode : MonoBehaviour 
 {
+
+    public UnityEvent OnScoreChange;
+
+    public enum GameState
+    {
+        NotStarted,Normal,Pvp,Over
+    }
+
+    public static ClassicMode instance;
     public ulong Score;
 
     public float StepSpawn;
     public float DarknesScale;
 
+    public int MusicAt;
+
+    public int SpawnUZIAt;
+
+    public int StartRainAt;
+
     public AudioSource GameplayMusic;
+    public AudioSource MultiplayerMusic;
 
     public Material DarknessMaterial;
 
@@ -35,43 +53,17 @@ public class ClassicMode : MonoBehaviour
     public GameObject GamePlayUI;
     public GameObject MenuUI;
 
-    public int MusicAt;
+    [HideInInspector]
+    public GameState State;
 
-    public int SpawnUZIAt;
-
-    public int StartRainAt;
-
-    float Steps
+    void Awake()
     {
-        get
-        {
-            return Mathf.Abs(GameController.instance.PlayerPosition.position.y - StartYstep);
-        }
+        instance = this;
     }
-
-    ObjectSpawner spawner;
-
-    float StartYstep;
-    bool Gamestarted;
-    bool SpawnedUzi;
-
-    bool Rained;
-
-    bool SpawnedBandit;
-    bool ShowedBandit;
-
-    int RandomRainstart;
-    int NextLighning;
-
-    uint DefualtMagAmount;
-
-    float teen, normal;
-
-    //int afterbanditsteps = 1;
-    //int afterbanditstepcounter;
-
     void Start()
     {
+
+        State = GameState.NotStarted;
 
         Screen.SetResolution(1439,1080,true);
 
@@ -91,17 +83,19 @@ public class ClassicMode : MonoBehaviour
 
         RewardWeaponsCheck();
 
-    }
+        OnScoreChange.AddListener(UpdateScoreCounter);
 
+    }
     void Update()
     {
-
         if (!Input.GetKeyDown(KeyCode.W))
             return;
         if (Gamestarted)
             return;
 
         Gamestarted = true;
+        GameController.instance.OnStartGame.Invoke();
+        State = GameState.Normal;
 
         HideMenu();
         RestartWeapon();
@@ -110,16 +104,40 @@ public class ClassicMode : MonoBehaviour
     public void AddScore()
     {
         Score++;
+        OnScoreChange?.Invoke();
     }
     public void UpdateStepCounter()
     {
-        RandomSpawn();
+        if (State == GameState.Normal)
+            RandomSpawn();
+
+        
+        if(lastUpdateScore + 10 < (int)Score)
+            if (Mathf.Floor(Time.time % OnlineupdateFreqientli) == 0)
+                if (State != GameState.Over)
+                {
+                    lastUpdateScore = (int)Score;
+                    GameController.instance.Networkmanager.GetUpdateFromServer();
+                }
+
         NightDencitySet();
+    }
+    public void UpdateOnlinePlayerPositon()
+    {
+        onlineplayrposition = FindNearestplayer(GameController.instance.Networkmanager.ClientData);
+
+        print(onlineplayrposition.MacAddress + " , Score: " + onlineplayrposition.CurrentScore);
+    }
+
+    void UpdateScoreCounter()
+    {
         MusicSet();
-        ChechWeaponStates();
         SetRain();
         SparkLightning();
 
+        CheckWeaponStates();
+
+        TriggerAfter(150, RelaseBandit2);
         TriggerAfter(150, RelaseBandit2);
         TriggerAfter(150, ReleaseArmmorItem);
         TriggerAfter(200, ReleaseRinoCockroach);
@@ -127,163 +145,20 @@ public class ClassicMode : MonoBehaviour
         TriggerAfter(400, RelaseBandits);
         TriggerAfter(450, ReleasTeenCokcroaches);
 
-    }
-
-    void TriggerAfter(ulong score,Action act)
-    {
-        if (Score > score)
-            act();
-    }
-
-    void RewardWeaponsCheck()
-    {
-        int record = SaveAndLoad.TopRecord;
-
-        if(record >= 700)
-            Glock45Reward.SetActive(true);
-        else 
-            Destroy(Glock45Reward);
-
-        if (record >= 1000)
-            Colt1911Reward.SetActive(true);
-        else
-            Destroy(Colt1911Reward);
-        if (record >= 2000)
-            UZIReward.SetActive(true);
-        else
-            Destroy(UZIReward);
-
-        if (record >= 1500)
-            FriendlyBanditReward.SetActive(true);
-        else
-            Destroy(FriendlyBanditReward);
-    }
-    void HideMenu()
-    {
-        MenuUI.SetActive(false);
-        GamePlayUI.SetActive(true);
-    }
-    void RestartWeapon()
-    {
-        GameController.instance.PlayerWeapon.Ammo = GameController.instance.PlayerWeapon.Weapons[0].MagCapacity;
-        GameController.instance.PlayerWeapon.Mags = DefualtMagAmount;
-    }
-
-    void RandomSpawn()
-    {
-        if ((int)(Steps % StepSpawn) == 0)
-            spawner.SpawnRandom();
-    }
-    void NightDencitySet()
-    {
-        float distance = Steps / DarknesScale;
-
-        if (distance > 220)
-            return;
-
-
-        float Co = (255 - distance) / 255;
-        float light = (1 / (((255 - distance)) / 35)) * 60;
-
-
-        DarknessMaterial.color = new Color(Co, Co, Co);
-
-        if (light > 10)
-            PlayerLight.range = light;
-    }
-    void MusicSet()
-    {
-        if (!GameplayMusic.isPlaying && (int)Score > MusicAt)
-            GameplayMusic.Play();
-    }
-    void ChechWeaponStates()
-    {
-        if (!SpawnedUzi && Score > (ulong)SpawnUZIAt)
-        {
-            SpawnedUzi = true;
-            spawner.SpawnItem(spawner.Objects[2]);
-        }
-    }
-    void SetRain()
-    {
-
-        if (Score > (ulong)RandomRainstart)
-        {
-            Rained = true;
-
-            if (!Rain1.activeSelf)
-            {
-                Rain1.SetActive(true);
-                RainSound.SetActive(true);
-            }
-            else if (Score > (ulong)RandomRainstart + 30)
-            {
-                Rain2.SetActive(true);
-            }
-            else if (Score > (ulong)RandomRainstart + 60)
-            {
-                Rain3.SetActive(true);
-            }
-        }
-    }
-    void SparkLightning()
-    {
-        if (!Rained)
-            return;
-
-        if ((long)Score < NextLighning)
-             return;
-
-        Lightning.SetActive(false);
-        Lightning.SetActive(true);
-
-        NextLighning = (int)UnityEngine.Random.Range(Score, Score + 100);
-    }
-
-    void ReleasTeenCokcroaches()
-    {
-        spawner.Objects[12].SpawnProbeblity = spawner.Objects[0].SpawnProbeblity / 3;
-    }
-    void RelaseBandits()
-    {
-        spawner.Objects[13].SpawnProbeblity = 0.2f;
-    }
-    void RelaseBandit2()
-    {
-        spawner.Objects[15].SpawnProbeblity = 0.2f;
-    }
-    void ReleaseArmmorItem()
-    {
-        spawner.Objects[14].SpawnProbeblity = 0.2f;
-    }
-    void ReleaseWoodCockroach()
-    {
-        spawner.Objects[16].SpawnProbeblity = spawner.Objects[0].SpawnProbeblity / 6;
-    }
-    void ReleaseRinoCockroach()
-    {
-        spawner.Objects[17].SpawnProbeblity = spawner.Objects[0].SpawnProbeblity / 6;
-    }
-    void EnableCockroaches(bool enable)
-    {
-        if(!enable)
-        {
-            normal = spawner.Objects[0].SpawnProbeblity;
-            teen = spawner.Objects[12].SpawnProbeblity;
-            spawner.Objects[0].SpawnProbeblity = spawner.Objects[13].SpawnProbeblity = 0;
-        }
-        if (enable)
-        {
-            spawner.Objects[0].SpawnProbeblity = normal;
-            spawner.Objects[12].SpawnProbeblity = teen;
-        }
+        if (onlineplayrposition.CurrentScore > 5)
+            TriggerAfter(onlineplayrposition.CurrentScore, GenerateOnlinePlayers);
     }
 
     public void GameOver()
     {
-        GameplayMusic.Stop();
+        State = GameState.Over;
 
-        if(SaveAndLoad.TopRecord < (int)Score)
+        GameplayMusic.Stop();
+        MultiplayerMusic.Stop();
+
+        SaveAndLoad.LastRecord = (int)Score;
+
+        if (SaveAndLoad.TopRecord < (int)Score)
             SaveAndLoad.TopRecord = (int)Score;
     }
     public void Restart()
