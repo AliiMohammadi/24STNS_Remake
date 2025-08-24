@@ -10,7 +10,7 @@ public class PlayerMovement : MonoBehaviour
 
 	public UnityEvent OnMoveing;
 
-	void Update () 
+	void FixedUpdate () 
     {
 		if (Input.GetKey(KeyCode.W))
 			Move();

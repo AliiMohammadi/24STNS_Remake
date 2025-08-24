@@ -6,6 +6,9 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+using static Cockroach;
+using static TreeEditor.TreeEditorHelper;
+using static UnityEngine.GraphicsBuffer;
 
 public class Bandit : NPC
 {
@@ -36,12 +39,15 @@ public class Bandit : NPC
     protected float MaximumDistanceToShot = 2;
     protected float MinimumDistanceToShot = 10;
 
+    protected float SideDistance = 30;
+
     int delayValue;
     bool shotallow;
     int x;
+    int i;
 
     Vector3 startangle;
-
+    Vector2 randomposition;
     protected override void Start()
     {
         base.Start();
@@ -72,7 +78,12 @@ public class Bandit : NPC
         if (IsUndecided())
             IdleMode();
         else
-            AttackTarget(GetNearstTarget());
+        {
+            TargetInfo enemytoattack = GetNearstTarget();
+
+            if (IsEnemyOnTheSide(enemytoattack))
+                AttackTarget(enemytoattack);
+        }
     }
 
     public override void Die()
@@ -104,9 +115,25 @@ public class Bandit : NPC
     }
     protected virtual void IdleMode()
     {
-        if(FootStep.isPlaying)
-            FootStep.Stop();
+        float Camwidth = Camera.main.pixelWidth / 282;
+        float Camheight = Camera.main.pixelHeight / 120;
 
+        i++;
+
+        if (i % 600 == 0)
+        {
+            x++;
+            i = 0;
+            randomposition = new Vector2(transform.position.x + UnityEngine.Random.Range(-Camwidth * 4, Camwidth *4), transform.position.y + UnityEngine.Random.Range(Camheight, -Camheight ));
+
+        }
+
+        Vector2 TargetLocation = new Vector2(randomposition.x + (Mathf.Sin(x) * 4), randomposition.y + (Mathf.Sin(x) * 4));
+
+        LookAt(TargetLocation);
+
+        if (FootStep.isPlaying)
+            FootStep.Stop();
     }
     protected virtual void AttackTarget(TargetInfo target)
     {
@@ -162,10 +189,10 @@ public class Bandit : NPC
 
         return nearest;
     }
-
-    protected void LesMove(TargetInfo t)
+    protected void LesMove(TargetInfo target)
     {
-        Move(t.Object.position);
+
+        Move(target.Object.position);
 
         if (!FootStep.isPlaying)
             FootStep.Play();
@@ -240,6 +267,10 @@ public class Bandit : NPC
     protected bool IsUndecided()
     {
         return (Targets.Count == 0 && !Dead);
+    }
+    protected bool IsEnemyOnTheSide(TargetInfo enemy)
+    {
+        return Vector2.Distance(transform.position,enemy.Object.transform.position) <= SideDistance;
     }
 
     [Serializable]

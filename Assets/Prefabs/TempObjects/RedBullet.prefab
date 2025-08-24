@@ -265,7 +265,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   type: 1
-  Speed: 4500
+  Speed: 45
   LifeTime: 1
   MaxDeflect: 0
   FriendlyFier: 0

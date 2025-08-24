@@ -102,8 +102,9 @@ public partial class ClassicMode
     }
     void MusicSet()
     {
-        if (!GameplayMusic.isPlaying && (int)Score > MusicAt && State == GameState.Normal)
-            GameplayMusic.Play();
+        if (State == GameState.Normal)
+            GameController.instance.Musicmanager.PlayMusic("thesues");
+
     }
     void CheckWeaponStates()
     {
@@ -189,12 +190,15 @@ public partial class ClassicMode
     }
     void GenerateOnlinePlayers()
     {
-        if (State == GameState.Pvp)
+        if (onlineplayrposition.CurrentScore <= 5)
             return;
 
+        if (State == GameState.Pvp)
+        return;
+
         State = GameState.Pvp;
-        GameplayMusic.Stop();
-        MultiplayerMusic.Play();
+        GameController.instance.Musicmanager.PlayMusic("hell");
+
         print("PVP");
 
         GameObject onlineplayer = spawner.SpawnItem(spawner.Objects[18]);
@@ -203,30 +207,35 @@ public partial class ClassicMode
         {
             onlineplayrposition = new PlayerData();
             State = GameState.Normal;
-            GameplayMusic.Play();
-
+            GameController.instance.Musicmanager.PlayMusic("thesues");
         });
     }
     PlayerData FindNearestplayer(GameData data)
     {
-        if(data.IsPlayerOnline(GameController.instance.Networkmanager.playerData))
-            data.OnlinePlayers.Remove(GameController.instance.Networkmanager.playerData.MacAddress);
+
+        List<PlayerData> players = data.GetOnlinePlayers();
 
         PlayerData p = new PlayerData();
 
-        if (data.OnlinePlayers.Count == 0)
+        if (players.Count == 0)
             return p;
+
+        PlayerData playerdata = GameController.instance.Networkmanager.playerData;
+
+        if (playerdata.IsOnline)
+            players.Remove(playerdata);
 
         uint nearest = uint.MaxValue;
 
-        foreach (var item in data.OnlinePlayers)
+        foreach (var item in players)
         {
-            int s = (int)(item.Value.CurrentScore - Score);
+            int s = (int)(item.CurrentScore - Score);
+
             if(s != 0)
                 if (s < nearest)
                 {
                     nearest = (uint)s;
-                    p = item.Value;
+                    p = item;
                 }
         }
 

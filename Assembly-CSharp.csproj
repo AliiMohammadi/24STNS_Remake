@@ -58,6 +58,7 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\GamePlay\Characters\NPC.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Objects\ExplosiveObject.cs" />
+    <Compile Include="Assets\Programs\Epipe Core\Epipe.cs" />
     <Compile Include="Assets\Scripts\ScriptableObject\ObjectInfo.cs" />
     <Compile Include="Assets\Scripts\GamePlay\KeyboardShortCutEvent.cs" />
     <Compile Include="Assets\Scripts\Mods\Classic\DifficalityController.cs" />
@@ -65,6 +66,7 @@
     <Compile Include="Assets\Scripts\GamePlay\Bullet.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Player\PlayerHealth.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Player\PlayerMovement.cs" />
+    <Compile Include="Assets\Programs\Epipe Core\EpipeMessenger.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Camera\CameraSideSmoth.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\CameraShaker.cs" />
     <Compile Include="Assets\Scripts\Mods\Classic\GameoverForwardRetry.cs" />
@@ -81,9 +83,12 @@
     <Compile Include="Assets\Scripts\GamePlay\Player\WeaopnController.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\CameraShakeInstance.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Objects\TemproryObject.cs" />
+    <Compile Include="Assets\UnityMainThreadDispatcher.cs" />
     <Compile Include="Assets\Scripts\GamePlay\GameController.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Items\Ammo.cs" />
     <Compile Include="Assets\Scripts\GamePlay\UI\WeaponUI.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\Sounds\MusicManager.cs" />
+    <Compile Include="Assets\Scripts\Networking\NetworkManager.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Player\animatorFunctionsetter.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeOnTrigger.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Characters\Enemies\WoodCockroach.cs" />
@@ -101,8 +106,11 @@
     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeByDistance.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Demo\Sample Scripts\ShakeOnKeyPress.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Camera\Effects\Shake\EZ Camera Shake\Scripts\CameraShakePresets.cs" />
+    <Compile Include="Assets\Programs\Epipe Core\PipeInfo.cs" />
     <Compile Include="Assets\Scripts\GamePlay\Explosive.cs" />
+    <Compile Include="Assets\MultiTaskingExample.cs" />
     <Compile Include="Assets\Scripts\Mods\Classic\ObjectSpawner.cs" />
+    <Compile Include="Assets\Scripts\Mods\Classic\ClassicModeLocal.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -362,6 +370,9 @@
     </Reference>
     <Reference Include="Unity.Analytics.Tracker">
       <HintPath>Library\PackageCache\com.unity.analytics@3.7.1\Unity.Analytics.Tracker.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenPop">
+      <HintPath>Assets\Plugins\OpenPop.dll</HintPath>
     </Reference>
     <Reference Include="Newtonsoft.Json">
       <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.0.2\Runtime\Newtonsoft.Json.dll</HintPath>

@@ -1,14 +1,11 @@
 ﻿using EpipeCore;
 using Newtonsoft.Json;
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using System.Net.NetworkInformation;
 using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.Purchasing.MiniJSON;
 
 namespace STNS.Networking
 {
@@ -47,6 +44,8 @@ namespace STNS.Networking
             playerData.CurrentScore = (uint)ClassicMode.instance.Score;
             playerData.LastScore = (uint)SaveAndLoad.LastRecord;
             playerData.HighestScore = (uint)SaveAndLoad.TopRecord;
+            playerData.IsOnline = true;
+            
         }
         private void OnApplicationQuit()
         {
@@ -97,12 +96,13 @@ namespace STNS.Networking
 
             Debug.Log("start updating game And server.");
             GameData data = GetGameData();
-            Debug.Log($"Data recived. Online Players:{data.OnlinePlayers.Count}");
+            Debug.Log($"Data recived. Online Players:{data.GetOnlinePlayers().Count}");
 
+            playerData.IsOnline = false;
             playerData.CurrentScore = (uint)ClassicMode.instance.Score;
             data.LastAccessPlayer = playerData;
 
-            data.MakePlayerOffline(playerData);
+            data.RigesterOrUpdateplayer(playerData);
 
             SendGameData(data);
         }
@@ -149,7 +149,7 @@ namespace STNS.Networking
                     return GetGameData();
                 });
 
-                Debug.Log($"Data recived. Online Players:{data.OnlinePlayers.Count}");
+                Debug.Log($"Data recived. Online Players:{data.GetOnlinePlayers().Count}");
 
                 if (playerData.LastPlayTime.Ticks == 0)
                     playerData.LastPlayTime = DateTime.UtcNow;
@@ -193,71 +193,65 @@ namespace STNS.Networking
     [Serializable]
     public class GameData
     {
-        public Dictionary<string,PlayerData> AllData;
-        public Dictionary<string, PlayerData> OnlinePlayers;
+        public Dictionary<string,PlayerData> PlayersList;
+
         public PlayerData LastAccessPlayer;
 
         public GameData() 
         {
-            AllData = new Dictionary<string,PlayerData>();
-            OnlinePlayers = new Dictionary<string,PlayerData>();
+            PlayersList = new Dictionary<string,PlayerData>();
+        }
+
+        public List<PlayerData> GetOnlinePlayers()
+        {
+            return PlayersList.Values.Where(x => x.IsOnline).ToList();
         }
 
         public bool IsPlayerExist(PlayerData playerdata)
         {
-            return AllData.Where(x => string.Equals(x.Key, playerdata.MacAddress)).Count() != 0;
-        }
-        public bool IsPlayerOnline(PlayerData playerdata)
-        {
-            return OnlinePlayers.Where(x => string.Equals(x.Key, playerdata.MacAddress)).Count() != 0;
+            return PlayersList.Where(x => string.Equals(x.Key, playerdata.Id)).Count() != 0;
         }
 
         public void RigesterOrUpdateplayer(PlayerData playerData)
         {
             if (!IsPlayerExist(playerData))
             {
-                AllData.Add(playerData.MacAddress, playerData);
-
-                goto Final;
-            }
-
-            AllData[playerData.MacAddress] = playerData;
-
-            Final:
-            if (!IsPlayerOnline(playerData))
-            {
-                OnlinePlayers.Add(playerData.MacAddress, playerData);
+                PlayersList.Add(playerData.MacAddress, playerData);
                 return;
             }
 
-            OnlinePlayers[playerData.MacAddress] = playerData;
-        }
+            PlayersList[playerData.Id] = playerData;
 
-        public void MakePlayerOffline(PlayerData playerData)
-        {
-            if (!IsPlayerExist(playerData))
-            {
-                AllData.Add(playerData.MacAddress, playerData);
-
-                goto Final;
-            }
-
-            AllData[playerData.MacAddress] = playerData;
-
-        Final:
-            if (IsPlayerOnline(playerData))
-                OnlinePlayers.Remove(playerData.MacAddress);
         }
 
     }
 
     [Serializable]
-    public struct PlayerData
+    public class PlayerData : GameAccount
     {
         public string MacAddress;
         public DateTime LastPlayTime;
         public uint CurrentScore;
         public uint LastScore;
         public uint HighestScore;
+        public bool IsOnline;
+
+        public PlayerData() : base()
+        {
+
+        }
+    }
+
+    public class GameAccount
+    {
+        public string Id;
+        public string Name;
+
+        public List<GameAccount> Firends;
+
+        public GameAccount()
+        {
+            Firends = new List<GameAccount>();
+        }
     }
 }

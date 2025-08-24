@@ -15,7 +15,7 @@ D:/Developing/GameProjects/24STNS Remake
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-49327
+64947
 Successfully changed project path to: D:/Developing/GameProjects/24STNS Remake
 D:/Developing/GameProjects/24STNS Remake
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -47,7 +47,7 @@ D:/Developing/GameProjects/24STNS Remake
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Refreshing native plugins compatible for Editor in 76.17 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 78.06 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.1.24f1 (709dddfb713f)
 [Subsystems] Discovering subsystems at path A:/Apps/Unity/Unity 2022.1.24f1/Editor/Data/Resources/UnitySubsystems
@@ -63,42 +63,42 @@ Initialize mono
 Mono path[0] = 'A:/Apps/Unity/Unity 2022.1.24f1/Editor/Data/Managed'
 Mono path[1] = 'A:/Apps/Unity/Unity 2022.1.24f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'A:/Apps/Unity/Unity 2022.1.24f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56364
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56652
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: A:/Apps/Unity/Unity 2022.1.24f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 Register platform support module: A:/Apps/Unity/Unity 2022.1.24f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004952 seconds.
+Registered in 0.005355 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for Android target not found
-Refreshing native plugins compatible for Editor in 59.33 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 64.34 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.900 seconds
+- Completed reload, in  0.955 seconds
 Domain Reload Profiling:
-	ReloadAssembly (900ms)
-		BeginReloadAssembly (131ms)
+	ReloadAssembly (955ms)
+		BeginReloadAssembly (127ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (0ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
 			CreateAndSetChildDomain (1ms)
-		EndReloadAssembly (628ms)
-			LoadAssemblies (132ms)
+		EndReloadAssembly (679ms)
+			LoadAssemblies (128ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (166ms)
-				TypeCache.Initialize (166ms)
-					TypeCache.ScanAssembly (164ms)
+			SetupTypeCache (177ms)
+				TypeCache.Initialize (176ms)
+					TypeCache.ScanAssembly (174ms)
 				ResolveRequiredComponents (1ms)
 			ReleaseScriptCaches (0ms)
-			RebuildScriptCaches (36ms)
-			SetupLoadedEditorAssemblies (357ms)
+			RebuildScriptCaches (40ms)
+			SetupLoadedEditorAssemblies (381ms)
 				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (70ms)
-				SetLoadedEditorAssemblies (12ms)
-				RefreshPlugins (60ms)
+				InitializePlatformSupportModulesInManaged (78ms)
+				SetLoadedEditorAssemblies (14ms)
+				RefreshPlugins (65ms)
 				BeforeProcessingInitializeOnLoad (2ms)
-				ProcessInitializeOnLoadAttributes (147ms)
+				ProcessInitializeOnLoadAttributes (156ms)
 				ProcessInitializeOnLoadMethodAttributes (67ms)
 				AfterProcessingInitializeOnLoad (0ms)
 				EditorAssembliesLoaded (0ms)
@@ -106,57 +106,57 @@ Domain Reload Profiling:
 			AwakeInstancesAfterBackupRestoration (0ms)
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.006158 seconds.
+Registered in 0.007319 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Native extension for Android target not found
-Refreshing native plugins compatible for Editor in 0.82 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 1.25 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Package Manager log level set to [2]
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  1.537 seconds
+- Completed reload, in  1.664 seconds
 Domain Reload Profiling:
-	ReloadAssembly (1538ms)
-		BeginReloadAssembly (286ms)
+	ReloadAssembly (1665ms)
+		BeginReloadAssembly (309ms)
 			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (8ms)
+			DisableScriptedObjects (11ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (138ms)
-		EndReloadAssembly (1099ms)
-			LoadAssemblies (135ms)
+			CreateAndSetChildDomain (125ms)
+		EndReloadAssembly (1190ms)
+			LoadAssemblies (156ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (271ms)
-				TypeCache.Initialize (267ms)
-					TypeCache.ScanAssembly (263ms)
-				ResolveRequiredComponents (4ms)
+			SetupTypeCache (294ms)
+				TypeCache.Initialize (288ms)
+					TypeCache.ScanAssembly (282ms)
+				ResolveRequiredComponents (7ms)
 			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (63ms)
-			SetupLoadedEditorAssemblies (586ms)
+			RebuildScriptCaches (74ms)
+			SetupLoadedEditorAssemblies (629ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (17ms)
-				SetLoadedEditorAssemblies (8ms)
+				SetLoadedEditorAssemblies (10ms)
 				RefreshPlugins (1ms)
-				BeforeProcessingInitializeOnLoad (86ms)
-				ProcessInitializeOnLoadAttributes (297ms)
-				ProcessInitializeOnLoadMethodAttributes (172ms)
+				BeforeProcessingInitializeOnLoad (90ms)
+				ProcessInitializeOnLoadAttributes (314ms)
+				ProcessInitializeOnLoadMethodAttributes (192ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (8ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
 Platform modules already initialized, skipping
 ========================================================================
 Worker process is ready to serve import requests
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
-Refreshing native plugins compatible for Editor in 0.81 ms, found 2 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
+Refreshing native plugins compatible for Editor in 0.83 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2538 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 64 unused Assets / (1.3 MB). Loaded Objects now: 2971.
-Memory consumption went from 407.9 MB to 406.7 MB.
-Total: 8.420800 ms (FindLiveObjects: 0.296500 ms CreateObjectMapping: 0.074400 ms MarkObjects: 7.639600 ms  DeleteObjects: 0.408900 ms)
+Unloading 2547 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (1.3 MB). Loaded Objects now: 2984.
+Memory consumption went from 410.0 MB to 408.7 MB.
+Total: 8.591500 ms (FindLiveObjects: 0.297400 ms CreateObjectMapping: 0.077100 ms MarkObjects: 7.899400 ms  DeleteObjects: 0.316100 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
@@ -170,102 +170,1127 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 1190214.507598 seconds.
-  path: Assets/Prefabs/Enemies/Cockroach.prefab
-  artifactKey: Guid(da9eabf9c75306e4bb0827be6a7e8797) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Enemies/Cockroach.prefab using Guid(da9eabf9c75306e4bb0827be6a7e8797) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eae6d73e48c8b57df69d146c0c4e2b8b') in 0.347224 seconds 
+  Time since last request: 228740.925678 seconds.
+  path: Assets/Prefabs/TempObjects/Explosive.prefab
+  artifactKey: Guid(0251d10525b26b041a295008d663acd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Explosive.prefab using Guid(0251d10525b26b041a295008d663acd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b17ea31f07b979badecacbe4ab2da366') in 0.196795 seconds 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Prefabs/Enemies/TeenCockroach.prefab
-  artifactKey: Guid(fcbe5e6252c268a4cabb416bc07a03f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Enemies/TeenCockroach.prefab using Guid(fcbe5e6252c268a4cabb416bc07a03f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cdf25742218ffb58d960dcff203c396b') in 0.018233 seconds 
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/TempObjects/Whell.prefab
+  artifactKey: Guid(b3c9ab995a8f0f44587202ae3b1149ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Whell.prefab using Guid(b3c9ab995a8f0f44587202ae3b1149ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c7e5b910f7fe52e166208a4ca9726940') in 0.016341 seconds 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Prefabs/Enemies/Bandit2.prefab
-  artifactKey: Guid(b9bc6cbbfe7692c498bea149b5c659c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Enemies/Bandit2.prefab using Guid(b9bc6cbbfe7692c498bea149b5c659c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '73e4ba156643cbe0de9b1ec55beb2dfd') in 0.027264 seconds 
+  Time since last request: 0.000035 seconds.
+  path: Assets/Prefabs/TempObjects/Ball.prefab
+  artifactKey: Guid(432b0c6a6edad6241a1e5f28364541fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Ball.prefab using Guid(432b0c6a6edad6241a1e5f28364541fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5545b59679c23e887a42cc1cb1b555ed') in 0.049602 seconds 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Prefabs/Enemies/RinoCockroach.prefab
-  artifactKey: Guid(dedf6515ace20df45a7e1eec112d5c5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Enemies/RinoCockroach.prefab using Guid(dedf6515ace20df45a7e1eec112d5c5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd1a5a498961bc66ddb0e2eda7fd9ef27') in 0.015281 seconds 
+  Time since last request: 0.000034 seconds.
+  path: Assets/Prefabs/TempObjects/RedBullet.prefab
+  artifactKey: Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/RedBullet.prefab using Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'edc70dcbaaf0cc08170deca78210a248') in 0.074805 seconds 
 ========================================================================
 Received Import Request.
-  Time since last request: 293.587060 seconds.
-  path: Assets/Prefabs/Items/AmmoItem.prefab
-  artifactKey: Guid(8f4ed3412facc244d85979fa55892f44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Items/AmmoItem.prefab using Guid(8f4ed3412facc244d85979fa55892f44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '49f3064ac222849e4a703795671953b6') in 0.072423 seconds 
+  Time since last request: 0.000027 seconds.
+  path: Assets/Prefabs/Enemies/WoodCockroach.prefab
+  artifactKey: Guid(4391f5803098eac4b884a5b05d0df4ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Enemies/WoodCockroach.prefab using Guid(4391f5803098eac4b884a5b05d0df4ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02c27c8f226aea1a62233a5fca698093') in 0.081774 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Prefabs/TempObjects/GreenBullet.prefab
+  artifactKey: Guid(85ae83003b62730428d9eb9238ed8540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/GreenBullet.prefab using Guid(85ae83003b62730428d9eb9238ed8540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1a5657d2f7b9e94ab5a8419e9fbe7bc9') in 0.044755 seconds 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000028 seconds.
-  path: Assets/Prefabs/Items/Glock45Item.prefab
-  artifactKey: Guid(6bdc8cad15b14b1438a4d2ef8e477671) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Items/Glock45Item.prefab using Guid(6bdc8cad15b14b1438a4d2ef8e477671) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f5b1fd3a017ae553fb43931ab33a2724') in 0.026402 seconds 
+  path: Assets/Prefabs/Enemies/OnlineBandit Variant.prefab
+  artifactKey: Guid(0732c1dfaf3d9564a9c318a1578fdb6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Enemies/OnlineBandit Variant.prefab using Guid(0732c1dfaf3d9564a9c318a1578fdb6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f20462d6d743823278e795bce3ddd6be') in 0.057832 seconds 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Prefabs/Items/HandGunItem.prefab
-  artifactKey: Guid(c9801871b378f1840bb609a5dcb19fbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Items/HandGunItem.prefab using Guid(c9801871b378f1840bb609a5dcb19fbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e1bfa71681f697adebecb2481992bb9a') in 0.018600 seconds 
+  Time since last request: 0.000042 seconds.
+  path: Assets/Prefabs/TempObjects/colacan.prefab
+  artifactKey: Guid(0d1b659e0c8facc43ac538c8437bdec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/colacan.prefab using Guid(0d1b659e0c8facc43ac538c8437bdec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'feea5862805f8bdcc2a8f7f7ebfcf97d') in 0.017155 seconds 
 ========================================================================
 Received Import Request.
-  Time since last request: 2.982230 seconds.
-  path: Assets/Scenes/Classic.unity
-  artifactKey: Guid(265c2919a3135d44aa3e5c588d837554) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Classic.unity using Guid(265c2919a3135d44aa3e5c588d837554) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e33f716412197055ed060f247033523d') in 0.002731 seconds 
+  Time since last request: 0.000028 seconds.
+  path: Assets/Prefabs/TempObjects/Effects/Glassparts.prefab
+  artifactKey: Guid(095136ed0e1c7a64da771d414daaadf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Effects/Glassparts.prefab using Guid(095136ed0e1c7a64da771d414daaadf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f6cf3ffeecdb68c1cfd1478fb1a5e17') in 0.024001 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/TempObjects/GalssBottle.prefab
+  artifactKey: Guid(88cea2768db70d543ab9d8fe42006a6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/GalssBottle.prefab using Guid(88cea2768db70d543ab9d8fe42006a6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '678b2112a6c155b970b2951665a173d1') in 0.018734 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Prefabs/Enemies/Bandit2.prefab
+  artifactKey: Guid(b9bc6cbbfe7692c498bea149b5c659c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Enemies/Bandit2.prefab using Guid(b9bc6cbbfe7692c498bea149b5c659c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc982ea5b55c7d4c80625970a0d3f53c') in 0.028901 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 6.136383 seconds.
+  path: Assets/Prefabs/TempObjects/Effects
+  artifactKey: Guid(de1fb8b43010f294c9ea8d689af085bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Effects using Guid(de1fb8b43010f294c9ea8d689af085bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '824bfb5b0f30acba1b1df3bce8a087f7') in 0.002952 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 47.674949 seconds.
+  path: Assets/Prefabs/TempObjects/Bullet.prefab
+  artifactKey: Guid(fb99ef8dc76d97a44830c2bc18f1402d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Bullet.prefab using Guid(fb99ef8dc76d97a44830c2bc18f1402d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '541240f9db928109b826b537a730ed91') in 0.069238 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 11.648851 seconds.
+  path: Assets/Prefabs/TempObjects/BanditBullet.prefab
+  artifactKey: Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/BanditBullet.prefab using Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a56b6b3a04026921958140952da4cbb8') in 0.012132 seconds 
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.007305 seconds.
+Registered in 0.006443 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Native extension for Android target not found
-Refreshing native plugins compatible for Editor in 1.25 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 0.77 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  1.706 seconds
+- Completed reload, in  1.574 seconds
 Domain Reload Profiling:
-	ReloadAssembly (1707ms)
-		BeginReloadAssembly (208ms)
+	ReloadAssembly (1575ms)
+		BeginReloadAssembly (221ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (10ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (50ms)
+		EndReloadAssembly (1208ms)
+			LoadAssemblies (170ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (327ms)
+				TypeCache.Initialize (322ms)
+					TypeCache.ScanAssembly (316ms)
+				ResolveRequiredComponents (4ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (59ms)
+			SetupLoadedEditorAssemblies (620ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (29ms)
+				SetLoadedEditorAssemblies (11ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (74ms)
+				ProcessInitializeOnLoadAttributes (300ms)
+				ProcessInitializeOnLoadMethodAttributes (199ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (11ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.74 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2514 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (1.2 MB). Loaded Objects now: 2998.
+Memory consumption went from 407.7 MB to 406.4 MB.
+Total: 9.206700 ms (FindLiveObjects: 0.263700 ms CreateObjectMapping: 0.072000 ms MarkObjects: 8.271400 ms  DeleteObjects: 0.597900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 11.941191 seconds.
+  path: Assets/Prefabs/TempObjects/BanditBullet.prefab
+  artifactKey: Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/BanditBullet.prefab using Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d8331a29ba701fe0d75df5a0acebdfc') in 0.111703 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Prefabs/TempObjects/RedBullet.prefab
+  artifactKey: Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/RedBullet.prefab using Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b8e9886cd2249c3f2bc0d7b703b46bfe') in 0.017676 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.007864 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.92 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.583 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1584ms)
+		BeginReloadAssembly (204ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (52ms)
+		EndReloadAssembly (1224ms)
+			LoadAssemblies (166ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (301ms)
+				TypeCache.Initialize (295ms)
+					TypeCache.ScanAssembly (290ms)
+				ResolveRequiredComponents (5ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (60ms)
+			SetupLoadedEditorAssemblies (646ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (29ms)
+				SetLoadedEditorAssemblies (10ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (81ms)
+				ProcessInitializeOnLoadAttributes (309ms)
+				ProcessInitializeOnLoadMethodAttributes (209ms)
+				AfterProcessingInitializeOnLoad (7ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2514 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (1.2 MB). Loaded Objects now: 3001.
+Memory consumption went from 407.7 MB to 406.4 MB.
+Total: 8.121100 ms (FindLiveObjects: 0.261000 ms CreateObjectMapping: 0.069400 ms MarkObjects: 7.402200 ms  DeleteObjects: 0.386900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 10.789477 seconds.
+  path: Assets/Prefabs/TempObjects/BanditBullet.prefab
+  artifactKey: Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/BanditBullet.prefab using Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4ad50f82d5d3b13b7f37d948a8145ff') in 0.096945 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Prefabs/TempObjects/GreenBullet.prefab
+  artifactKey: Guid(85ae83003b62730428d9eb9238ed8540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/GreenBullet.prefab using Guid(85ae83003b62730428d9eb9238ed8540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9651f89f0531c3f0bdd2ee4b341042a3') in 0.014713 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.006817 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 1.05 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.653 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1654ms)
+		BeginReloadAssembly (185ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (11ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (43ms)
+		EndReloadAssembly (1328ms)
+			LoadAssemblies (142ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (285ms)
+				TypeCache.Initialize (281ms)
+					TypeCache.ScanAssembly (275ms)
+				ResolveRequiredComponents (5ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (56ms)
+			SetupLoadedEditorAssemblies (784ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (31ms)
+				SetLoadedEditorAssemblies (10ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (75ms)
+				ProcessInitializeOnLoadAttributes (383ms)
+				ProcessInitializeOnLoadMethodAttributes (273ms)
+				AfterProcessingInitializeOnLoad (11ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (14ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.27 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2514 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (1.2 MB). Loaded Objects now: 3004.
+Memory consumption went from 407.7 MB to 406.4 MB.
+Total: 8.896700 ms (FindLiveObjects: 0.269500 ms CreateObjectMapping: 0.069600 ms MarkObjects: 8.177300 ms  DeleteObjects: 0.378700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 24.627714 seconds.
+  path: Assets/Prefabs/TempObjects/BanditBullet.prefab
+  artifactKey: Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/BanditBullet.prefab using Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b1d88e6c1fa6c176dff157c49fb4df8') in 0.098015 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/TempObjects/RedBullet.prefab
+  artifactKey: Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/RedBullet.prefab using Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0012223467e1f6f2f63ddbfa0d2b094d') in 0.015283 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 49.552709 seconds.
+  path: Assets/Prefabs/TempObjects/BanditBullet.prefab
+  artifactKey: Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/BanditBullet.prefab using Guid(57c2f4fbc7fc05941819161aadf8683a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '92d27be4b7260c6ce01179502d61ed64') in 0.029398 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Prefabs/TempObjects/RedBullet.prefab
+  artifactKey: Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/RedBullet.prefab using Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '297fde1ec7eccee88212a118458afc8a') in 0.019129 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.007541 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 1.13 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.603 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1604ms)
+		BeginReloadAssembly (192ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (41ms)
+		EndReloadAssembly (1290ms)
+			LoadAssemblies (165ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (360ms)
+				TypeCache.Initialize (356ms)
+					TypeCache.ScanAssembly (350ms)
+				ResolveRequiredComponents (4ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (47ms)
+			SetupLoadedEditorAssemblies (674ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (26ms)
+				SetLoadedEditorAssemblies (8ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (78ms)
+				ProcessInitializeOnLoadAttributes (371ms)
+				ProcessInitializeOnLoadMethodAttributes (183ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (10ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.06 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2514 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (1.2 MB). Loaded Objects now: 3007.
+Memory consumption went from 407.7 MB to 406.5 MB.
+Total: 7.772900 ms (FindLiveObjects: 0.292100 ms CreateObjectMapping: 0.070000 ms MarkObjects: 7.052700 ms  DeleteObjects: 0.356600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.007782 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 1.39 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.497 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1498ms)
+		BeginReloadAssembly (190ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (9ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
 			CreateAndSetChildDomain (46ms)
-		EndReloadAssembly (1355ms)
-			LoadAssemblies (153ms)
+		EndReloadAssembly (1189ms)
+			LoadAssemblies (148ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (314ms)
-				TypeCache.Initialize (305ms)
-					TypeCache.ScanAssembly (299ms)
+			SetupTypeCache (280ms)
+				TypeCache.Initialize (271ms)
+					TypeCache.ScanAssembly (265ms)
 				ResolveRequiredComponents (9ms)
 			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (71ms)
-			SetupLoadedEditorAssemblies (749ms)
+			RebuildScriptCaches (66ms)
+			SetupLoadedEditorAssemblies (629ms)
 				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (33ms)
-				SetLoadedEditorAssemblies (12ms)
-				RefreshPlugins (1ms)
-				BeforeProcessingInitializeOnLoad (88ms)
-				ProcessInitializeOnLoadAttributes (374ms)
-				ProcessInitializeOnLoadMethodAttributes (235ms)
+				InitializePlatformSupportModulesInManaged (29ms)
+				SetLoadedEditorAssemblies (8ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (79ms)
+				ProcessInitializeOnLoadAttributes (297ms)
+				ProcessInitializeOnLoadMethodAttributes (209ms)
 				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.59 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2515 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.3 MB). Loaded Objects now: 3010.
+Memory consumption went from 408.0 MB to 406.7 MB.
+Total: 10.278000 ms (FindLiveObjects: 0.297400 ms CreateObjectMapping: 0.072300 ms MarkObjects: 9.555700 ms  DeleteObjects: 0.351000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.007538 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 1.30 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.402 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1403ms)
+		BeginReloadAssembly (186ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (44ms)
+		EndReloadAssembly (1078ms)
+			LoadAssemblies (136ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (309ms)
+				TypeCache.Initialize (305ms)
+					TypeCache.ScanAssembly (300ms)
+				ResolveRequiredComponents (4ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (61ms)
+			SetupLoadedEditorAssemblies (543ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (26ms)
+				SetLoadedEditorAssemblies (10ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (67ms)
+				ProcessInitializeOnLoadAttributes (275ms)
+				ProcessInitializeOnLoadMethodAttributes (158ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 3.77 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2515 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.3 MB). Loaded Objects now: 3013.
+Memory consumption went from 408.1 MB to 406.8 MB.
+Total: 10.622500 ms (FindLiveObjects: 0.272500 ms CreateObjectMapping: 0.101800 ms MarkObjects: 9.924500 ms  DeleteObjects: 0.322200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.005591 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 1.44 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.483 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1484ms)
+		BeginReloadAssembly (185ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (39ms)
+		EndReloadAssembly (1147ms)
+			LoadAssemblies (150ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (288ms)
+				TypeCache.Initialize (283ms)
+					TypeCache.ScanAssembly (278ms)
+				ResolveRequiredComponents (5ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (60ms)
+			SetupLoadedEditorAssemblies (607ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (32ms)
+				SetLoadedEditorAssemblies (10ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (74ms)
+				ProcessInitializeOnLoadAttributes (286ms)
+				ProcessInitializeOnLoadMethodAttributes (198ms)
+				AfterProcessingInitializeOnLoad (6ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
 			AwakeInstancesAfterBackupRestoration (9ms)
 Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 5.13 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 4.47 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 2505 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 57 unused Assets / (1.3 MB). Loaded Objects now: 2984.
-Memory consumption went from 406.0 MB to 404.7 MB.
-Total: 11.133200 ms (FindLiveObjects: 0.370300 ms CreateObjectMapping: 0.128300 ms MarkObjects: 10.083900 ms  DeleteObjects: 0.548600 ms)
+Unloading 2515 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.3 MB). Loaded Objects now: 3016.
+Memory consumption went from 408.1 MB to 406.8 MB.
+Total: 8.532200 ms (FindLiveObjects: 0.292200 ms CreateObjectMapping: 0.101700 ms MarkObjects: 7.808300 ms  DeleteObjects: 0.328500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.009063 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.87 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.345 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1346ms)
+		BeginReloadAssembly (179ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (37ms)
+		EndReloadAssembly (1034ms)
+			LoadAssemblies (141ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (296ms)
+				TypeCache.Initialize (290ms)
+					TypeCache.ScanAssembly (283ms)
+				ResolveRequiredComponents (6ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (47ms)
+			SetupLoadedEditorAssemblies (522ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (25ms)
+				SetLoadedEditorAssemblies (8ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (61ms)
+				ProcessInitializeOnLoadAttributes (267ms)
+				ProcessInitializeOnLoadMethodAttributes (155ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.02 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2515 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.3 MB). Loaded Objects now: 3019.
+Memory consumption went from 408.1 MB to 406.8 MB.
+Total: 9.010900 ms (FindLiveObjects: 0.354300 ms CreateObjectMapping: 0.158800 ms MarkObjects: 8.012900 ms  DeleteObjects: 0.483600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.007340 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.86 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.474 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1475ms)
+		BeginReloadAssembly (185ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (39ms)
+		EndReloadAssembly (1167ms)
+			LoadAssemblies (147ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (310ms)
+				TypeCache.Initialize (306ms)
+					TypeCache.ScanAssembly (300ms)
+				ResolveRequiredComponents (4ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (58ms)
+			SetupLoadedEditorAssemblies (616ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (28ms)
+				SetLoadedEditorAssemblies (11ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (66ms)
+				ProcessInitializeOnLoadAttributes (298ms)
+				ProcessInitializeOnLoadMethodAttributes (208ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 6.35 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2515 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.3 MB). Loaded Objects now: 3022.
+Memory consumption went from 408.1 MB to 406.8 MB.
+Total: 9.157400 ms (FindLiveObjects: 0.259900 ms CreateObjectMapping: 0.069300 ms MarkObjects: 8.353000 ms  DeleteObjects: 0.473400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.006098 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.83 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.312 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1313ms)
+		BeginReloadAssembly (214ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (10ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (47ms)
+		EndReloadAssembly (948ms)
+			LoadAssemblies (159ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (228ms)
+				TypeCache.Initialize (224ms)
+					TypeCache.ScanAssembly (219ms)
+				ResolveRequiredComponents (4ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (45ms)
+			SetupLoadedEditorAssemblies (509ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (23ms)
+				SetLoadedEditorAssemblies (9ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (64ms)
+				ProcessInitializeOnLoadAttributes (252ms)
+				ProcessInitializeOnLoadMethodAttributes (156ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.01 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2515 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.3 MB). Loaded Objects now: 3025.
+Memory consumption went from 408.1 MB to 406.8 MB.
+Total: 11.591600 ms (FindLiveObjects: 0.429400 ms CreateObjectMapping: 0.208500 ms MarkObjects: 10.643400 ms  DeleteObjects: 0.308900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 337.463900 seconds.
+  path: Assets/Prefabs/TempObjects/GreenBullet.prefab
+  artifactKey: Guid(85ae83003b62730428d9eb9238ed8540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/GreenBullet.prefab using Guid(85ae83003b62730428d9eb9238ed8540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1a982b019ce895e6d6a1c1dcbd070d08') in 0.134753 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 3.222735 seconds.
+  path: Assets/Prefabs/TempObjects/RedBullet.prefab
+  artifactKey: Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/RedBullet.prefab using Guid(82875244f636a134ebe4002663b1c258) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ee69a47a3356b644aa5aa60b100f9c7c') in 0.011931 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.946389 seconds.
+  path: Assets/Prefabs/TempObjects/Ball.prefab
+  artifactKey: Guid(432b0c6a6edad6241a1e5f28364541fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Ball.prefab using Guid(432b0c6a6edad6241a1e5f28364541fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a3d244e19968e89fcecb5e1ee7860e70') in 0.026220 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Prefabs/TempObjects/Explosive.prefab
+  artifactKey: Guid(0251d10525b26b041a295008d663acd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Explosive.prefab using Guid(0251d10525b26b041a295008d663acd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c8295cecb27bdf0582b1ef87aaef3da') in 0.021113 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/TempObjects/Whell.prefab
+  artifactKey: Guid(b3c9ab995a8f0f44587202ae3b1149ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Whell.prefab using Guid(b3c9ab995a8f0f44587202ae3b1149ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c66cdf76c0a55df97da569aabeabadc5') in 0.015849 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/TempObjects/colacan.prefab
+  artifactKey: Guid(0d1b659e0c8facc43ac538c8437bdec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/colacan.prefab using Guid(0d1b659e0c8facc43ac538c8437bdec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be319c8e5b4304019073e88920a6d28d') in 0.015907 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.006814 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 1.30 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.502 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1503ms)
+		BeginReloadAssembly (186ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (10ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (42ms)
+		EndReloadAssembly (1164ms)
+			LoadAssemblies (146ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (294ms)
+				TypeCache.Initialize (290ms)
+					TypeCache.ScanAssembly (284ms)
+				ResolveRequiredComponents (4ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (58ms)
+			SetupLoadedEditorAssemblies (613ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (30ms)
+				SetLoadedEditorAssemblies (11ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (70ms)
+				ProcessInitializeOnLoadAttributes (292ms)
+				ProcessInitializeOnLoadMethodAttributes (202ms)
+				AfterProcessingInitializeOnLoad (6ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.44 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2514 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 57 unused Assets / (1.2 MB). Loaded Objects now: 3028.
+Memory consumption went from 407.9 MB to 406.6 MB.
+Total: 10.205400 ms (FindLiveObjects: 0.260000 ms CreateObjectMapping: 0.074600 ms MarkObjects: 9.241000 ms  DeleteObjects: 0.628300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 59.395478 seconds.
+  path: Assets/Prefabs/TempObjects/Ball.prefab
+  artifactKey: Guid(432b0c6a6edad6241a1e5f28364541fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Ball.prefab using Guid(432b0c6a6edad6241a1e5f28364541fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd0509df816c7fedf5f07639b7672af2c') in 0.087827 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Prefabs/TempObjects/Explosive.prefab
+  artifactKey: Guid(0251d10525b26b041a295008d663acd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/Explosive.prefab using Guid(0251d10525b26b041a295008d663acd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fefefe9d2ac7bb7ca6be1b7b73d27c6f') in 0.021299 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Prefabs/TempObjects/GalssBottle.prefab
+  artifactKey: Guid(88cea2768db70d543ab9d8fe42006a6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TempObjects/GalssBottle.prefab using Guid(88cea2768db70d543ab9d8fe42006a6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '11e3ae1d1e0ba22707af97a9774c5506') in 0.017566 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 100.552314 seconds.
+  path: Assets/Art Works/Box.png
+  artifactKey: Guid(e7ffb48934e03a04094fb76eb9f224f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Box.png using Guid(e7ffb48934e03a04094fb76eb9f224f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1e19458f800391634c19340eb29aae87') in 0.105607 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 1.544503 seconds.
+  path: Assets/Art Works/network.svg
+  artifactKey: Guid(f18627d7461958943a7f885438510920) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/network.svg using Guid(f18627d7461958943a7f885438510920) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26d864c71e074e2e5d607e46a6834d01') in 0.007976 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 46.116814 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/1991Colt.png
+  artifactKey: Guid(90cf992f8bf159c4388efca52c1d2dce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/1991Colt.png using Guid(90cf992f8bf159c4388efca52c1d2dce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8f848cc112f05978e806d85c00547e0f') in 0.044402 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/AUG-A2.png
+  artifactKey: Guid(f0a8be61c184e964598d9e54771fd32b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/AUG-A2.png using Guid(f0a8be61c184e964598d9e54771fd32b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '97615839e4bf032fc7398d38161fbbb9') in 0.165324 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Art Works/Gameplay/composit-2.jpg
+  artifactKey: Guid(cc20bfe63ea245f44a4443d48be33965) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/composit-2.jpg using Guid(cc20bfe63ea245f44a4443d48be33965) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '31639844876fd84029a67abecd933f4f') in 0.048176 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Art Works/Gameplay/Enemies/deadcockroach.png
+  artifactKey: Guid(57e83784ae4c54140a194032e59b5516) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Enemies/deadcockroach.png using Guid(57e83784ae4c54140a194032e59b5516) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd34df9f12662c6901e09780af87aab3c') in 0.025233 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Art Works/Gameplay/dirt4.jpg
+  artifactKey: Guid(ba3937840fb504542a150934e4c9dce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/dirt4.jpg using Guid(ba3937840fb504542a150934e4c9dce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '27864f7b88865dd3ba5d11781144b0f1') in 0.036189 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl14.png
+  artifactKey: Guid(692dc9a7eba960a448066a69ced89fe5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl14.png using Guid(692dc9a7eba960a448066a69ced89fe5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '18f9fd574f3de63f6041ecd0e9dc131e') in 0.046047 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Art Works/Gameplay/dirt5.jpg
+  artifactKey: Guid(d6aea8fe9b3b7814d9eb1c98144cbaf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/dirt5.jpg using Guid(d6aea8fe9b3b7814d9eb1c98144cbaf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '24f8c37c39be2604bc4de55a4e1873f9') in 0.052363 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Art Works/Gameplay/Enemies/WoodCockroach.png
+  artifactKey: Guid(a43db6bcd318ccd4f9f0ef312d312771) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Enemies/WoodCockroach.png using Guid(a43db6bcd318ccd4f9f0ef312d312771) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '076c9ca3c4235dba2ed3c47e6d0c1ce9') in 0.019212 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl10.png
+  artifactKey: Guid(9dcace1b00f757c4683059f0724ad1ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl10.png using Guid(9dcace1b00f757c4683059f0724ad1ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b034903954f8b78bd797b97fe601b704') in 0.027163 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Art Works/Gameplay/dirt6.jpg
+  artifactKey: Guid(5c6e2fb3538b7f04da6cd3a87f3cded2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/dirt6.jpg using Guid(5c6e2fb3538b7f04da6cd3a87f3cded2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '80132cfc47263901dcb9978a1a462a94') in 0.043560 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl17.png
+  artifactKey: Guid(1326b8fd639894f4999ded25bc90f6ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl17.png using Guid(1326b8fd639894f4999ded25bc90f6ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3976fe99a1625657783b5ebb0f04e18a') in 0.027173 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/Mag.png
+  artifactKey: Guid(b3282ad17e00bfc4a8f820fe9b46f7a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/Mag.png using Guid(b3282ad17e00bfc4a8f820fe9b46f7a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '329e3d67fdebcbf0630fe48ea9b6c536') in 0.028160 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/J3.png
+  artifactKey: Guid(00f749626526cc049966986e74a24350) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/J3.png using Guid(00f749626526cc049966986e74a24350) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fbada2dafe42bb62594a37d2fa962b76') in 0.152174 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Art Works/Gameplay/colacan.png
+  artifactKey: Guid(d17c27fe3ee9b3c44b5818a90bae9e23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/colacan.png using Guid(d17c27fe3ee9b3c44b5818a90bae9e23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d66c1119d162521ecae62bd8d54df66') in 0.044952 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/Consept/aug-a2-pixel-art-v0-hrffbks4f2ia1.jpg
+  artifactKey: Guid(a06603fa70cf6b94eb3f54b5930c7369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/Consept/aug-a2-pixel-art-v0-hrffbks4f2ia1.jpg using Guid(a06603fa70cf6b94eb3f54b5930c7369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0c510908136a861ec4c4ec2bf4185dd4') in 0.166956 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Art Works/Gameplay/dirt2.jpg
+  artifactKey: Guid(9baa0d8af509bcf43a405fae300ed4c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/dirt2.jpg using Guid(9baa0d8af509bcf43a405fae300ed4c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '43a7018ae06308034ec2d5ec2b9d1ac4') in 0.041355 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Art Works/Gameplay/Enemies/siena-s-spritesheet-enemy.png
+  artifactKey: Guid(aa610f2977754094abc89910c8f0cf58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Enemies/siena-s-spritesheet-enemy.png using Guid(aa610f2977754094abc89910c8f0cf58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ced509e56bf824b4112396c0e04d05e') in 0.054950 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl6.png
+  artifactKey: Guid(e83d7efeb1e7a8d43bb71a3e202812ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl6.png using Guid(e83d7efeb1e7a8d43bb71a3e202812ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a97e8aca70528dd92a1b677daec4f538') in 0.024053 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/Consept/g36c-pixel-art-with-and-without-attachments-v0-ye9c44enbwga1.jpg
+  artifactKey: Guid(49f818a2f33f3f74299d047aec427bf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/Consept/g36c-pixel-art-with-and-without-attachments-v0-ye9c44enbwga1.jpg using Guid(49f818a2f33f3f74299d047aec427bf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '709ac9979a749a8f7cd26e867a4053d2') in 0.114363 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl19.png
+  artifactKey: Guid(c87ae8a6cc3e8b143bb6a679e835a744) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl19.png using Guid(c87ae8a6cc3e8b143bb6a679e835a744) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a745f0dca23cdc7aa3ef95967761b53') in 0.025046 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl9.png
+  artifactKey: Guid(14de91e6d58b4f14d9341452c11b64f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl9.png using Guid(14de91e6d58b4f14d9341452c11b64f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74024d43880e2d97ed08331cdad50b08') in 0.026327 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Art Works/Gameplay/molotove.png
+  artifactKey: Guid(18402cbd0135be24bb5a14f0c0b27a81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/molotove.png using Guid(18402cbd0135be24bb5a14f0c0b27a81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bd246f674b86af7a6b872bfdb8d42514') in 0.052291 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/hand.png
+  artifactKey: Guid(dafc284667acc70468aac0a3e342b87a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/hand.png using Guid(dafc284667acc70468aac0a3e342b87a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a3746d1b7535fd104e59a882c7edf1ed') in 0.023634 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Art Works/Gameplay/Enemies/DeadWoodCockroach.png
+  artifactKey: Guid(1ba34803207c3e24fbba655cc413eb71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Enemies/DeadWoodCockroach.png using Guid(1ba34803207c3e24fbba655cc413eb71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '92b13bbe3d9e8d449e654a9a42fa2432') in 0.023498 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Art Works/Gameplay/Bang.png
+  artifactKey: Guid(11ed3f2f4ea89d34eb54b1acffa6500c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Bang.png using Guid(11ed3f2f4ea89d34eb54b1acffa6500c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '261cc8221965c631313ac6a8400e5815') in 0.023348 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Art Works/Gameplay/Enemies/RoundedCockroach.png
+  artifactKey: Guid(edac7c4eb17e7454384c3fd3a7c5bc92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Enemies/RoundedCockroach.png using Guid(edac7c4eb17e7454384c3fd3a7c5bc92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7def5fa5f69c96b44ea0df2a8d716a34') in 0.020112 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Art Works/Gameplay/glasspowder.png
+  artifactKey: Guid(c7ae2580459afe148a4f5afd2489739d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/glasspowder.png using Guid(c7ae2580459afe148a4f5afd2489739d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e93a8b52d6f4ef19eb68e9e6727762c1') in 0.055964 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Art Works/Gameplay/composit-1.jpg
+  artifactKey: Guid(4a4a0bb6b3f918a42beaf60ef3316ad2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/composit-1.jpg using Guid(4a4a0bb6b3f918a42beaf60ef3316ad2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c0bc2f536bbfe3db32db59ef52c9c672') in 0.046804 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Art Works/UI/Clock.png
+  artifactKey: Guid(a4e393ffd4669124eb36236593e17998) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/UI/Clock.png using Guid(a4e393ffd4669124eb36236593e17998) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96ab39c823b3ad229720fea222702fd4') in 0.032665 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl12.png
+  artifactKey: Guid(fda69652131e0c54bb2104ca78542964) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl12.png using Guid(fda69652131e0c54bb2104ca78542964) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5b4a0ae2fad9b541e049aaad3828538') in 0.034828 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/Airsoft-1991Colt.png
+  artifactKey: Guid(fec7c73a4339f424cb8eadbf4f72f02d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/Airsoft-1991Colt.png using Guid(fec7c73a4339f424cb8eadbf4f72f02d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fec69c41264450fdcb0ad55140bca254') in 0.029871 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Art Works/Gameplay/Enemies/TeenCockroach.png
+  artifactKey: Guid(f76f691cce6e81643bad6b2795023ff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Enemies/TeenCockroach.png using Guid(f76f691cce6e81643bad6b2795023ff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ca904b611714d4f1926e5487243d0d50') in 0.022185 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Art Works/Gameplay/Weapons/Glock45.png
+  artifactKey: Guid(6e08479e31964254184ebe9de7b4737f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Weapons/Glock45.png using Guid(6e08479e31964254184ebe9de7b4737f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c771a6178c54ab7100489d7fbd9d7ea5') in 0.040904 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Art Works/Gameplay/Background/Street-simpl2.png
+  artifactKey: Guid(b6b183ee0c7162e4dbe93a269dfc2862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art Works/Gameplay/Background/Street-simpl2.png using Guid(b6b183ee0c7162e4dbe93a269dfc2862) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef335d7ce85789501943c5b130a5dca1') in 0.027901 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.005818 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 0.94 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  1.485 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1486ms)
+		BeginReloadAssembly (186ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (8ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (46ms)
+		EndReloadAssembly (1152ms)
+			LoadAssemblies (146ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (301ms)
+				TypeCache.Initialize (294ms)
+					TypeCache.ScanAssembly (287ms)
+				ResolveRequiredComponents (7ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (62ms)
+			SetupLoadedEditorAssemblies (602ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (32ms)
+				SetLoadedEditorAssemblies (9ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (74ms)
+				ProcessInitializeOnLoadAttributes (297ms)
+				ProcessInitializeOnLoadMethodAttributes (185ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (7ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.73 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2514 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 54 unused Assets / (1.2 MB). Loaded Objects now: 3107.
+Memory consumption went from 408.1 MB to 406.9 MB.
+Total: 9.215200 ms (FindLiveObjects: 0.383900 ms CreateObjectMapping: 0.319700 ms MarkObjects: 8.187300 ms  DeleteObjects: 0.322700 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 

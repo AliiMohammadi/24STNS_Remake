@@ -16,6 +16,7 @@ public class GameController : MonoBehaviour
 	public WeaopnController PlayerWeapon;
 	public PlayerHealth PlayerHealth;
     public NetworkManager Networkmanager;
+    public MusicManager Musicmanager;
 
 	public GUIpanelController PanelController;
 
@@ -34,11 +35,6 @@ public class GameController : MonoBehaviour
 	{
         instance = this;
 
-        PanelController = FindObjectOfType<GUIpanelController>();
-        PlayerWeapon = FindObjectOfType<WeaopnController>();
-        PlayerHealth = FindObjectOfType<PlayerHealth>();
-        CameraChaker = FindObjectOfType<ShakeByEvent>();
-        Networkmanager = FindObjectOfType<NetworkManager>();
         cockroaches = FindObjectsOfType<Cockroach>().ToList();
     }
 	void Start () 

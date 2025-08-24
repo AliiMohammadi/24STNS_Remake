@@ -32,9 +32,6 @@ public partial class ClassicMode : MonoBehaviour
 
     public int StartRainAt;
 
-    public AudioSource GameplayMusic;
-    public AudioSource MultiplayerMusic;
-
     public Material DarknessMaterial;
 
     public Light PlayerLight;
@@ -63,6 +60,8 @@ public partial class ClassicMode : MonoBehaviour
     void Start()
     {
 
+        onlineplayrposition = new STNS.Networking.PlayerData();
+
         State = GameState.NotStarted;
 
         Screen.SetResolution(1439,1080,true);
@@ -85,9 +84,12 @@ public partial class ClassicMode : MonoBehaviour
 
         OnScoreChange.AddListener(UpdateScoreCounter);
 
+        GameController.instance.Musicmanager.PlayMusic("alien");
+
     }
     void Update()
     {
+        
         if (!Input.GetKeyDown(KeyCode.W))
             return;
         if (Gamestarted)
@@ -100,7 +102,12 @@ public partial class ClassicMode : MonoBehaviour
         HideMenu();
         RestartWeapon();
     }
-     
+
+    void OnGUI()
+    {
+        GUI.Label(new Rect(0, 0, 200, 200), "FPS: " + ((int)(1.0f / Time.smoothDeltaTime)).ToString());
+    }
+
     public void AddScore()
     {
         Score++;
@@ -131,7 +138,8 @@ public partial class ClassicMode : MonoBehaviour
 
     void UpdateScoreCounter()
     {
-        MusicSet();
+        TriggerAfter((ulong)MusicAt, MusicSet);
+
         SetRain();
         SparkLightning();
 
@@ -145,16 +153,14 @@ public partial class ClassicMode : MonoBehaviour
         TriggerAfter(400, RelaseBandits);
         TriggerAfter(450, ReleasTeenCokcroaches);
 
-        if (onlineplayrposition.CurrentScore > 5)
-            TriggerAfter(onlineplayrposition.CurrentScore, GenerateOnlinePlayers);
+        TriggerAfter(onlineplayrposition.CurrentScore, GenerateOnlinePlayers);
     }
 
     public void GameOver()
     {
         State = GameState.Over;
 
-        GameplayMusic.Stop();
-        MultiplayerMusic.Stop();
+        GameController.instance.Musicmanager.StopAllMusic();
 
         SaveAndLoad.LastRecord = (int)Score;
 
